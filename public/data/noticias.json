@@ -11,13 +11,10 @@
    "## LOS RESPALDOS",
    "Representantes de los mineros artesanales y pequeños productores mineros de La Rinconada, Lunar de Oro y Ananea se reunieron con el candidato y expresaron su compromiso de respaldar su propuesta. Participaron la Corporación Minera Ananea S.A. (CMASA) y la Central de Cooperativas Mineras Rinconada y Lunar de Oro Ltda. (CECOMIRL).",
    "Según los representantes del sector, el compromiso busca impulsar una agenda que promueva el desarrollo de la pequeña minería, fortalezca la actividad productiva y dinamice la economía regional.",
-   "El sábado 5 de diciembre también se difundió un pronunciamiento atribuido a Yubert que respalda a Quispe Pandia. “Estoy totalmente de acuerdo contigo mi estimado Eduardo Quispe Pandia, las personas más necesitadas necesitan el apoyo del Gobierno Regional”, señala el texto, que convoca a la unidad entre el norte y el sur, y entre quechuas y aymaras.",
    "## DENUNCIAS",
    "Olga Mamani Quispe y doña Flora desmintieron un supuesto reportaje en video que habría usado sus imágenes y testimonios sin autorización. Aseguran que nunca dieron esas entrevistas y que el material habría sido manipulado con inteligencia artificial. Es una versión de parte: no se ha identificado a los responsables.",
    "El diario regional Sin Fronteras denunció la falsificación de una de sus portadas, que atribuyó a un abogado que reside en Juliaca y es asesor legal de Marcelino Tonconi. La portada apócrifa aludiría a la madre de Quispe Pandia. Hasta ahora no se informó de una denuncia formal.",
-   "Por otro lado, vecinos de la avenida Leoncio Prado alertaron al Jurado Nacional de Elecciones (JNE) sobre personas que colocan banderas atribuidas a Ahora Nación en postes de alumbrado público. Pidieron a las autoridades electorales y a la Municipalidad Provincial de Puno verificar y sancionar lo que consideran una infracción.",
-   "## EL MENSAJE",
-   "En un mensaje a la población, Quispe Pandia pidió “reflexionar su voto con el corazón en la mano” y votar “con conciencia, valentía y amor por nuestra tierra” para construir “un Puno digno, transparente y libre de corrupción”."
+   "Por otro lado, vecinos de la avenida Leoncio Prado alertaron al Jurado Nacional de Elecciones (JNE) sobre personas que colocan banderas atribuidas a Ahora Nación en postes de alumbrado público. Pidieron a las autoridades electorales y a la Municipalidad Provincial de Puno verificar y sancionar lo que consideran una infracción."
   ],
   "datos": [
    "Segunda vuelta regional: domingo 6 de diciembre",
@@ -39,7 +36,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 7,
+  "impacto": 8,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1972-0892715e.jpg"
  },
@@ -48,12 +45,16 @@
   "slug": "nicasio-instala-la-primera-mesa-de-sufragio-en-san-roman",
   "titular": "Nicasio instala la primera mesa de sufragio en San Román",
   "bajada": "La mesa N.° 075120, en la provincia de Lampa, quedó lista a las 6:04 a. m. en la I.E. Agroindustrial.",
-  "antetitulo": "JORNADA ELECTORAL EN LA JURISDICCIÓN DE LA ODPE SAN ROMÁN",
+  "antetitulo": "ARRANCÓ LA JORNADA ELECTORAL EN LA JURISDICCIÓN DE LA ODPE SAN ROMÁN",
   "lugar": "Nicasio",
   "cuerpo": [
    "La mesa de sufragio N.° 075120, del distrito de Nicasio, en la provincia de Lampa, fue la primera en instalarse en la jurisdicción de la Oficina Descentralizada de Procesos Electorales (ODPE) San Román. Quedó lista a las 6:04 a. m. del domingo 6 de diciembre.",
-   "La mesa funciona en la Institución Educativa Agroindustrial de Nicasio. La ODPE San Román reportó esta instalación como la primera a nivel de su jurisdicción, que comprende la provincia de San Román y distritos de Lampa.",
-   "Con esta apertura arrancó la jornada electoral en el ámbito de la ODPE San Román. Los electores de Nicasio pueden acudir a sufragar en el horario establecido para la jornada."
+   "Con esta apertura arrancó la jornada electoral en el ámbito de la ODPE San Román, que comprende la provincia de San Román y distritos de Lampa. La instalación se registró en el reporte de la propia oficina electoral como la primera a nivel de su jurisdicción.",
+   "## EL LOCAL",
+   "La mesa funciona en la Institución Educativa Agroindustrial de Nicasio, en la provincia de Lampa. Allí quedó conformada y lista para recibir a los electores del distrito poco después de las 6:00 a. m.",
+   "El reporte de instalación detalla que se trata de la mesa N.° 075120, correspondiente al distrito de Nicasio. Fue la primera en abrir entre todas las mesas que dependen de la ODPE San Román.",
+   "## QUÉ SIGUE",
+   "Los electores de Nicasio pueden acudir a sufragar en el horario establecido para la jornada. A partir de esta primera instalación, se esperaba que las demás mesas de la jurisdicción fueran abriendo a lo largo de la mañana."
   ],
   "datos": [
    "Primera mesa instalada en la ODPE San Román: N.° 075120, distrito de Nicasio, provincia de Lampa",
@@ -73,31 +74,28 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 6,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1973-1be442d2.jpg"
  },
  {
   "id": 1853,
   "slug": "nina-de-7-anos-de-puno-gana-concurso-nacional-con-historieta-sobre-el-agua",
-  "titular": "Niña de 7 años de Puno gana concurso nacional con historieta sobre el agua",
-  "bajada": "Heidy Yamileth Quispe Flores, de la I. E. P. 70013 Barrio Mañazo, destacó entre 31 finalistas de todo el país con “Gotita Sikuri”.",
+  "titular": "Niña de 7 años de Puno gana concurso nacional",
+  "bajada": "Heidy Yamileth Quispe Flores, de la I. E. P. 70013 Barrio Mañazo, destacó entre 31 finalistas con la historieta “Gotita Sikuri”.",
   "antetitulo": "CONCURSO ESCOLAR GOTA DE ORO DE LA SUNASS",
   "lugar": "Puno",
   "cuerpo": [
-   "Heidy Yamileth Quispe Flores, de 7 años, estudiante de segundo grado de la I. E. P. 70013 Barrio Mañazo de Puno, obtuvo el primer lugar a nivel nacional en la categoría historieta (primer nivel) del concurso escolar Gota de Oro. El certamen es organizado por la Superintendencia Nacional de Servicios de Saneamiento (Sunass).",
-   "La niña destacó entre 31 finalistas de todo el país con su historieta “Gotita Sikuri: juntos por agua segura, juntos por la vida”. La obra se distingue por su lenguaje coloquial, narrativo, descriptivo y emotivo, con un enfoque reflexivo y persuasivo. Presenta la problemática de una comunidad desde la mirada y la sensibilidad de una niña, y la convierte en un mensaje de conciencia ambiental y compromiso social con el agua.",
-   "La profesora Marithza Mamani Borda, quien asesoró a la estudiante, resaltó que los estudiantes pueden aportar grandes mensajes para la reflexión y el uso responsable del agua.",
-   "La ganadora recibió una bicicleta, una tablet, juegos lúdicos, una caja de 20 litros de agua de mesa y una estatuilla de reconocimiento. Los premios fueron entregados por el jefe de la Sunass en Puno, Javier Sócrates Pineda Ancco, quien reconoció el esfuerzo y el resultado de la participante.",
-   "## EL CONCURSO",
-   "El Concurso Escolar Nacional Gota de Oro convoca cada año a colegios, estudiantes, padres y docentes de instituciones públicas y privadas de todo el país. Tiene las categorías de proyecto innovador, historietas del agua, ahorro del agua en el hogar y campaña de comunicación. Busca fomentar la creatividad en la niñez y la juventud, y promueve valores como la responsabilidad y la solidaridad con la conservación del agua potable y los servicios de saneamiento.",
-   "La Sunass recuerda que los usuarios pueden recibir orientación en su línea corta 1899 o reportar problemas operacionales al WhatsApp (01) 614 3180. También pueden acudir a su oficina en la av. El Sol 943, Puno, de lunes a viernes, de 8:00 a. m. a 5:00 p. m."
+   "Heidy Yamileth Quispe Flores, de 7 años, alumna de segundo grado de la I. E. P. 70013 Barrio Mañazo de Puno, obtuvo el primer lugar nacional en la categoría historieta (primer nivel) del concurso escolar Gota de Oro, que organiza la Superintendencia Nacional de Servicios de Saneamiento (Sunass).",
+   "La niña se impuso entre 31 finalistas de todo el país con su obra “Gotita Sikuri: juntos por agua segura, juntos por la vida”. La historieta presenta la problemática de una comunidad desde la mirada de una niña y la convierte en un mensaje de conciencia ambiental y compromiso con el agua.",
+   "La profesora Marithza Mamani Borda, quien la asesoró, resaltó que los estudiantes pueden aportar grandes mensajes para la reflexión y el uso responsable del agua.",
+   "La ganadora recibió una bicicleta, una tablet, juegos lúdicos, una caja de 20 litros de agua de mesa y una estatuilla. Los premios los entregó el jefe de la Sunass en Puno, Javier Sócrates Pineda Ancco."
   ],
   "datos": [
-   "Heidy Yamileth Quispe Flores, 7 años, segundo grado, I. E. P. 70013 Barrio Mañazo, primer lugar nacional en historieta (primer nivel)",
+   "Heidy Yamileth Quispe Flores, 7 años, segundo grado, primer lugar nacional en historieta (primer nivel)",
    "31 finalistas nacionales",
-   "Premios, profesora asesora Marithza Mamani Borda, jefe de Sunass Puno Javier Sócrates Pineda Ancco, datos de contacto y descripción del concurso",
-   "Fecha del texto: Puno, 4 de diciembre de 2026"
+   "Premios entregados por Javier Sócrates Pineda Ancco, jefe de la Sunass en Puno",
+   "Profesora asesora: Marithza Mamani Borda"
   ],
   "tema": "Educación",
   "seccion": "educacion",
@@ -105,16 +103,16 @@
   "fecha": "2026-12-06T06:31:00",
   "imagen": "img/noticias/n1853-57c0acd0.jpg",
   "foco": "40% 33%",
-  "pie": "Niña de 7 años de Puno gana concurso nacional con historieta sobre el agua",
+  "pie": "Niña de 7 años de Puno gana concurso nacional",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 4,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1853-7e47b817.jpg"
+  "imagen_compartir": "img/compartir/n1853-beaec54c.jpg"
  },
  {
   "id": 1968,
@@ -146,32 +144,28 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 8,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1968-90da5c22.jpg"
  },
  {
   "id": 1895,
   "slug": "detienen-a-conductores-ebrios-tras-choque-de-combi-y-camioneta-en-puno",
-  "titular": "Detienen a conductores ebrios tras choque de combi y camioneta en Puno",
-  "bajada": "Ambos dieron positivo en el dosaje etílico cualitativo. Varios pasajeros quedaron atrapados, pero no hubo heridos de gravedad.",
-  "antetitulo": "Choque en la intersección de las avenidas El Sol y Titicaca",
+  "titular": "Detienen a dos conductores ebrios tras choque en Puno",
+  "bajada": "Una combi y una camioneta quedaron enganchadas y varios pasajeros quedaron atrapados. No hubo heridos de gravedad.",
+  "antetitulo": "CHOQUE EN LAS AVENIDAS EL SOL Y TITICACA",
   "lugar": "Puno",
   "cuerpo": [
-   "Los conductores de una combi y de una camioneta que chocaron la noche del viernes 4 de diciembre en la intersección de las avenidas El Sol y Titicaca, en Puno, dieron positivo al examen cualitativo de dosaje etílico, según información policial. Ambos fueron detenidos.",
-   "En el choque participaron una camioneta Toyota Hilux blanca, de placa BJM-932, y una combi de servicio urbano de la línea 10 de la empresa El Balserito, de matrícula Z2O-953. Por el impacto, las unidades quedaron enganchadas y varios pasajeros se quedaron atrapados por momentos dentro de la combi. Algunos salieron por la puerta del conductor y otros por la parte posterior.",
-   "Los ocupantes presentaron golpes, pero no se reportaron heridos de gravedad. Bomberos y policías auxiliaron a los pasajeros.",
-   "La Policía identificó a los conductores como Maricruz Eudocia Chambilla Ticona (37), que manejaba la combi, y Darío Mamani Paucar (50), chofer de la camioneta. Fueron puestos a disposición de la Sección de Investigación de Accidentes de Tránsito (SIAT) por el presunto delito de conducción en estado de ebriedad con daños materiales. El caso fue comunicado a la fiscal de turno, Haydee Quico López.",
-   "Tras el accidente, testigos señalaron que la camioneta habría cruzado con luz roja y que su conductor presuntamente estaba bajo los efectos del alcohol. También indicaron que se retiró del lugar tras ser intervenido por un policía. Otra versión responsabilizó al conductor de la combi. Los vecinos pidieron revisar las cámaras de seguridad para esclarecer las circunstancias y determinar responsabilidades."
+   "Los conductores de una combi y de una camioneta que chocaron la noche del viernes 4 de diciembre en la intersección de las avenidas El Sol y Titicaca, en Puno, dieron positivo al dosaje etílico cualitativo, según información policial. Ambos fueron detenidos.",
+   "El impacto dejó enganchadas a una camioneta Toyota Hilux blanca (placa BJM-932) y a una combi de la línea 10 de la empresa El Balserito (placa Z2O-953). Varios pasajeros quedaron atrapados por momentos en la combi y algunos salieron por otras puertas. Presentaron golpes, pero no se reportaron heridos de gravedad.",
+   "La Policía identificó a los conductores como Maricruz Eudocia Chambilla Ticona (37), de la combi, y Darío Mamani Paucar (50), de la camioneta. Fueron puestos a disposición de la Sección de Investigación de Accidentes de Tránsito (SIAT) por el presunto delito de conducción en estado de ebriedad con daños materiales. El caso fue comunicado a la fiscal de turno, Haydee Quico López.",
+   "Testigos señalaron que la camioneta habría cruzado con luz roja, aunque otra versión responsabilizó al conductor de la combi. Vecinos pidieron revisar las cámaras de seguridad."
   ],
   "datos": [
-   "Choque en la intersección de las avenidas El Sol y Titicaca entre una combi y una camioneta",
-   "Pasajeros atrapados porque las unidades quedaron enganchadas; salieron por la puerta del conductor y la parte posterior",
-   "Ocupantes con golpes, sin heridos de gravedad; auxilio de bomberos y policías",
-   "Testigos: la camioneta habría cruzado con luz roja y su conductor se retiró tras ser intervenido; otra versión culpa a la combi; vecinos piden revisar cámaras",
-   "Ambos conductores positivo en dosaje etílico cualitativo; combi línea 10 de El Balserito; Toyota Hilux blanca",
-   "Placas BJM-932 (camioneta) y Z2O-953 (combi)",
-   "Conductores: Maricruz Eudocia Chambilla Ticona (37) y Darío Mamani Paucar (50); detenidos y puestos a disposición de la SIAT; fiscal de turno Haydee Quico López"
+   "Choque entre combi y camioneta en las avenidas El Sol y Titicaca, Puno",
+   "Ambos conductores dieron positivo en dosaje etílico cualitativo y fueron detenidos",
+   "Conductores: Maricruz Eudocia Chambilla Ticona (37) y Darío Mamani Paucar (50)",
+   "Casos comunicado a la fiscal de turno Haydee Quico López"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -179,7 +173,7 @@
   "fecha": "2026-12-06T06:30:00",
   "imagen": "img/noticias/n1895-4d99a951.jpg",
   "foco": "50% 38%",
-  "pie": "Detienen a conductores ebrios tras choque de combi y camioneta en Puno",
+  "pie": "Detienen a dos conductores ebrios tras choque en Puno",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -188,7 +182,7 @@
   "edicion": 15,
   "impacto": 8,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1895-90ec46ac.jpg"
+  "imagen_compartir": "img/compartir/n1895-3d47b39e.jpg"
  },
  {
   "id": 1876,
@@ -314,14 +308,13 @@
   "lugar": "Puno",
   "cuerpo": [
    "Una mujer fue detenida la noche del sábado 5 de diciembre en Puno, tras una persecución policial a una camioneta con placa adulterada. Otros dos ocupantes huyeron a pie por el descampado de Cancharani.",
-   "Agentes de la Unidad de Emergencias (UNEME) patrullaban la avenida Circunvalación con el jirón Ayacucho cuando notaron que la camioneta Mitsubishi llevaba una placa que no coincidía con el registro de la Sunarp. Al recibir la orden de detenerse, el conductor huyó por el jirón Ayacucho hacia el barrio Ricardo Palma y siguió por la trocha rumbo a Cancharani.",
-   "Los ocupantes quedaron acorralados en un descampado, a un kilómetro y medio del cementerio de Cancharani, y abandonaron el vehículo. La Policía capturó a la mujer; sus dos acompañantes escaparon aprovechando la oscuridad.",
-   "La placa original es V0J-623 y figura a nombre de Marianela Deyci Flores Marca. Dentro hallaron restos de la placa falsa, D3Z-417. En la unidad se incautaron un televisor, una motosierra y balones de gas.",
-   "La Policía pidió a quienes hayan sufrido robos en sus viviendas acudir a la Comisaría Central de Puno para denunciar y reconocer sus pertenencias."
+   "Agentes de la Unidad de Emergencias (UNEME) patrullaban la avenida Circunvalación con el jirón Ayacucho cuando notaron que la camioneta Mitsubishi llevaba una placa que no coincidía con el registro de la Sunarp. El conductor huyó por el jirón Ayacucho hacia el barrio Ricardo Palma y siguió por la trocha rumbo a Cancharani.",
+   "Acorralados en un descampado, los ocupantes abandonaron el vehículo. La Policía capturó a la mujer; sus dos acompañantes escaparon aprovechando la oscuridad.",
+   "En la camioneta se incautaron un televisor, una motosierra y balones de gas. La Policía pidió a quienes hayan sufrido robos en sus viviendas acudir a la Comisaría Central de Puno para denunciar y reconocer sus pertenencias."
   ],
   "datos": [
    "Intervención de la UNEME la noche del sábado 5 de diciembre; una mujer detenida y dos fugados",
-   "Camioneta Mitsubishi, placa original V0J-623 y placa falsa D3Z-417",
+   "Camioneta Mitsubishi con placa adulterada",
    "Objetos incautados: televisor, motosierra y balones de gas",
    "Llamado a víctimas a acudir a la Comisaría Central de Puno"
   ],
@@ -338,7 +331,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 8,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1970-bf17878c.jpg"
  },
@@ -387,30 +380,34 @@
  {
   "id": 1963,
   "slug": "dos-choques-en-azangaro-dejan-dos-heridos-y-autos-destrozados",
-  "titular": "Dos choques en Azángaro dejan dos heridos y autos destrozados",
-  "bajada": "Un conductor quedó atrapado en su camioneta en Asillo y fue rescatado por vecinos. En la vía a Muñani, otro choque dejó daños y un conductor habría huido.",
-  "antetitulo": "DOS ACCIDENTES DE TRÁNSITO EN LA PROVINCIA EL SÁBADO",
+  "titular": "Camioneta cae a un río y dos choques dejan heridos en Azángaro",
+  "bajada": "Dos personas fueron evacuadas tras el despiste en San Antón y dos conductores resultaron heridos en Asillo. Otro choque ocurrió en la vía a Muñani.",
+  "antetitulo": "TRES ACCIDENTES EN 48 HORAS EN LA PROVINCIA DE AZÁNGARO",
   "lugar": "Azángaro",
   "cuerpo": [
-   "Dos choques ocurrieron el sábado 5 de diciembre en la provincia de Azángaro. En Asillo, dos conductores resultaron heridos; en la vía a Muñani, dos vehículos quedaron destrozados y uno de los conductores habría abandonado el lugar.",
-   "El choque en Asillo ocurrió a las 9:30 p. m. aproximadamente, entre un automóvil de placa Z5F-319, conducido por Angel Ccosi Apaza, y una camioneta H1 de placa V5T-951, manejada por Casimiro Quincho Arenas. Este último quedó atrapado en el asiento del conductor y fue rescatado por vecinos de la zona.",
-   "Ambos conductores viajaban solos y fueron trasladados en ambulancia al Hospital de Azángaro. Al lugar llegaron efectivos de la Comisaría de Asillo, personal de Serenazgo y una ambulancia del Centro de Salud. La comisaría no cuenta con un patrullero disponible para emergencias.",
-   "El otro accidente fue a las 2:30 p. m., en la curva del desvío a la microcuenca Yanamayo, cerca del exbotadero San Martín. Un automóvil blanco y otro vehículo oscuro quedaron con la parte delantera destrozada. No se ha confirmado si hay heridos ni las causas."
+   "Una camioneta cayó a un río en San Antón, dos conductores quedaron heridos en un choque en Asillo y otros dos vehículos colisionaron en la vía a Muñani. Los tres accidentes ocurrieron entre el viernes 4 y el sábado 5 de diciembre en la provincia de Azángaro.",
+   "## CAYÓ AL RÍO",
+   "A las 2:00 a. m. del viernes 4, una camioneta blanca JAC, de placa Z9A-742, se despistó en la carretera Interoceánica, a la altura del puente Suchini, en el centro poblado de San Isidro, distrito de San Antón. El vehículo terminó en las aguas del río.",
+   "Según la delegación policial de San Antón, los efectivos acudieron al llamado de emergencia, auxiliaron a dos personas y las evacuaron al hospital de Azángaro. No se ha dado a conocer su identidad ni su estado de salud. Una consulta vehicular indica que la unidad pertenecería a Rural Alianza. La Policía realiza diligencias para esclarecer las circunstancias.",
+   "## CHOQUE EN ASILLO",
+   "A las 9:30 p. m. del sábado 5 chocaron un automóvil de placa Z5F-319, conducido por Angel Ccosi Apaza hacia Juliaca, y una camioneta H1 de placa V5T-951, manejada por Casimiro Quincho Arenas hacia Progreso. Ambos conductores resultaron heridos y hubo daños materiales de consideración.",
+   "Quincho Arenas quedó atrapado en el asiento del conductor y vecinos lo rescataron. Ambos fueron llevados en ambulancia al Hospital de Azángaro, donde les evaluarían la gravedad de sus lesiones. Llegaron efectivos de la Comisaría de Asillo, Serenazgo de la Municipalidad y una ambulancia del Centro de Salud de Asillo. La comisaría no cuenta con un patrullero disponible para emergencias.",
+   "## VÍA A MUÑANI",
+   "El sábado 5, a las 2:30 p. m., un automóvil blanco y otro vehículo oscuro chocaron en la curva del desvío hacia la microcuenca Yanamayo, cerca del exbotadero San Martín. Ambos quedaron con la parte delantera destrozada y con piezas esparcidas en la vía.",
+   "Según información preliminar, uno de los conductores, que iba en un vehículo plomo, habría abandonado el lugar. No se ha confirmado si hay heridos ni las causas del choque."
   ],
   "datos": [
-   "Choque en Asillo a las 9:30 p. m. del sábado 5 de diciembre entre un automóvil Z5F-319 y una camioneta H1 V5T-951",
-   "Conductores: Angel Ccosi Apaza y Casimiro Quincho Arenas, ambos heridos y trasladados al Hospital de Azángaro",
-   "Quincho Arenas quedó atrapado y fue rescatado por vecinos",
-   "La Comisaría de Asillo no tiene patrullero disponible",
-   "Choque a las 2:30 p. m. en la curva del desvío a la microcuenca Yanamayo, vía Muñani, con un conductor que habría huido"
+   "Camioneta JAC Z9A-742 cayó al río en San Antón a las 2:00 a. m. del viernes 4 de diciembre; dos personas evacuadas al hospital de Azángaro",
+   "Choque en Asillo a las 9:30 p. m. del sábado 5 dejó dos conductores heridos",
+   "Choque en la vía a Muñani a las 2:30 p. m. del sábado 5; un conductor habría huido"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
   "ambito": "LOCAL",
   "fecha": "2026-12-06T06:05:00",
-  "imagen": "img/noticias/n1963-93166bcf.jpg",
+  "imagen": "img/noticias/n1963-414ef0c0.jpg",
   "foco": "50% 38%",
-  "pie": "Dos choques en Azángaro dejan dos heridos y autos destrozados",
+  "pie": "Camioneta cae a un río y dos choques dejan heridos en Azángaro",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -419,7 +416,7 @@
   "edicion": 15,
   "impacto": 8,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1963-2ea2f4a9.jpg"
+  "imagen_compartir": "img/compartir/n1963-f1f79c4d.jpg"
  },
  {
   "id": 1969,
@@ -459,18 +456,15 @@
  {
   "id": 1964,
   "slug": "gobierno-de-keiko-fujimori-administra-la-crisis-sin-corregir-sus-causas",
-  "titular": "Gobierno de Keiko Fujimori administra la crisis sin corregir sus causas",
-  "bajada": "Las motobombas entregadas en Piura quedaron guardadas durante la crecida y los decretos de seguridad priorizan militares en cárceles.",
-  "antetitulo": "EL NIÑO, LA INSEGURIDAD Y LA MINERÍA ILEGAL",
+  "titular": "Gobierno atiende emergencias sin atacar sus causas",
+  "bajada": "Las motobombas entregadas en Piura quedaron guardadas durante la crecida y los primeros decretos de seguridad priorizan llevar militares a las cárceles.",
+  "antetitulo": "EL NIÑO, INSEGURIDAD Y MINERÍA ILEGAL PONEN A PRUEBA AL PAÍS",
   "lugar": "Puno",
   "cuerpo": [
-   "El Gobierno de Keiko Fujimori enfrenta las lluvias de El Niño, la inseguridad y las economías ilegales con medidas de urgencia, pero sin emprender las reformas que atacarían sus causas. Así lo plantea un análisis sobre la gestión del Ejecutivo a dos siglos de la fundación de la república.",
-   "En Piura, las motobombas entregadas a los municipios quedaron guardadas en plena crecida, y en Castilla los propios residentes tuvieron que operar una de ellas. El Ejecutivo envía tropas y maquinaria al norte, pero atiende los efectos sin mencionar ni corregir los factores que originan la emergencia.",
+   "El Gobierno de Keiko Fujimori enfrenta las lluvias de El Niño, la inseguridad y las economías ilegales con medidas de urgencia, pero sin emprender las reformas que atacarían sus causas, según un análisis sobre la gestión del Ejecutivo.",
+   "En Piura, las motobombas entregadas a los municipios quedaron guardadas en plena crecida, y en Castilla los propios residentes tuvieron que operar una de ellas. El Ejecutivo envía tropas y maquinaria al norte, pero no corrige los factores que originan la emergencia.",
    "En seguridad, la presidenta prometió devolver a la Policía “el respeto, el equipamiento y el respaldo político”, y el Congreso le dio permiso para dictar normas hasta el 20 de enero. Sin embargo, los primeros decretos priorizan llevar militares a las cárceles, mientras la formación de los agentes y la corrupción en sus filas siguen sin reforma.",
-   "## EL REINFO",
-   "En minería, la Cámara de Diputados aprobó, con apoyo del Ministerio de Energía y Minas, cerrar el Reinfo, registro que por años permitió a miles de mineros trabajar sin cumplir las reglas. Aun así, falta el voto del Senado y la ley llega sin presupuesto adicional. Queda pendiente ordenar quién puede explotar zonas de grandes ganancias y vigilar que la actividad deje de arrasar ríos y bosques.",
-   "La historiadora Carmen McEvoy sostiene que ese viejo modelo llegó a su límite y que superarlo exige liderazgo y valentía. “Esta catástrofe desnudará a un Estado acostumbrado a repartir favores antes que a servir a la gente”, advirtió sobre el impacto de El Niño.",
-   "El análisis concluye que una urgencia que solo se administra termina por volverse permanente, y que el ideal republicano se defiende con hechos y no con discursos."
+   "En minería, la Cámara de Diputados aprobó cerrar el Reinfo, pero falta el voto del Senado y la ley llega sin presupuesto adicional."
   ],
   "datos": [
    "El Congreso autorizó al Ejecutivo a dictar normas hasta el 20 de enero",
@@ -484,7 +478,7 @@
   "fecha": "2026-12-06T05:00:00",
   "imagen": "img/noticias/n1964-19dfa582.jpg",
   "foco": "66% 71%",
-  "pie": "Gobierno de Keiko Fujimori administra la crisis sin corregir sus causas",
+  "pie": "Gobierno atiende emergencias sin atacar sus causas",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -493,7 +487,7 @@
   "edicion": 15,
   "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1964-ab66d1ff.jpg"
+  "imagen_compartir": "img/compartir/n1964-d190bb48.jpg"
  },
  {
   "id": 1960,
@@ -594,7 +588,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1959-9193b706.jpg"
  },
@@ -639,51 +633,16 @@
   "imagen_compartir": null
  },
  {
-  "id": 1922,
-  "slug": "eduardo-quispe-pandia-es-anunciado-gobernador-de-puno",
-  "titular": "Eduardo Quispe Pandia es anunciado gobernador de Puno",
-  "bajada": "El anuncio da por ganador a Quispe Pandia, pero otros reportes ubicaban la votación el domingo 6 de diciembre.",
-  "antetitulo": "RESULTADO ANUNCIADO PARA LA SEGUNDA VUELTA REGIONAL",
-  "lugar": "Puno",
-  "cuerpo": [
-   "Eduardo Quispe Pandia ganó la segunda vuelta electoral y será el próximo gobernador regional de Puno, según los resultados difundidos el sábado 5 de diciembre. Con ese resultado asumiría la conducción del Gobierno Regional para el próximo periodo de gestión.",
-   "La información tiene un punto por aclarar: otros reportes del mismo sábado hablaban de la contienda entre Pandia y Tonconi como una votación que se definía el domingo 6 de diciembre, y no precisaban el cargo en disputa.",
-   "El mismo día circuló una encuesta que atribuye 53.30% a un candidato y 46.70% a otro. Los resultados aparecían asociados a apelativos y no a nombres, y no se informó la empresa encuestadora, la muestra, el margen de error ni las fechas del trabajo de campo.",
-   "También se difundieron señalamientos contra Tonconi, a quien se atribuyen robos en el municipio de San Antón y en el Colegio de Ingenieros. Se le sindica además como testaferro de su hermano prófugo, quien habría sustraído millones de soles del Gobierno Regional de Tacna. Son acusaciones de parte, sin pruebas."
-  ],
-  "datos": [
-   "Eduardo Quispe Pandia fue anunciado como ganador de la segunda vuelta para gobernador regional de Puno",
-   "Otros reportes del 5 de diciembre ubicaban la contienda Pandia–Tonconi el domingo 6 de diciembre",
-   "Encuesta sin ficha técnica: 53.30% frente a 46.70%",
-   "Tonconi es señalado de robos y de ser testaferro de su hermano prófugo, acusaciones sin pruebas"
-  ],
-  "tema": "Política",
-  "seccion": "politica",
-  "ambito": "REGIONAL",
-  "fecha": "2026-12-05T21:28:00",
-  "imagen": null,
-  "foco": null,
-  "pie": "Eduardo Quispe Pandia es anunciado gobernador de Puno",
-  "credito": "",
-  "medios": [],
-  "fuentes": 1,
-  "enlaces": [],
-  "boletin": 15,
-  "edicion": 15,
-  "impacto": 7,
-  "fijada": false,
-  "imagen_compartir": null
- },
- {
   "id": 1955,
   "slug": "puno-sera-sede-de-feria-docente-tec",
-  "titular": "Puno será sede de feria Docente TEC",
+  "titular": "Puno será sede de la feria Docente TEC",
   "bajada": "Docentes de la región presentarán proyectos que usan tecnologías digitales para mejorar los aprendizajes.",
   "antetitulo": "RECONOCERÁN PROYECTOS DOCENTES CON TECNOLOGÍA DIGITAL",
   "lugar": "Puno",
   "cuerpo": [
-   "Puno será sede de la II Feria de Proyectos de Innovación Educativa con Tecnologías Digitales «Docente TEC», que busca presentar y reconocer los proyectos innovadores de los docentes de la región.",
-   "La feria mostrará iniciativas que incorporan tecnologías digitales para fortalecer las prácticas en aula y mejorar los aprendizajes de los estudiantes."
+   "Puno será sede de la II Feria de Proyectos de Innovación Educativa con Tecnologías Digitales «Docente TEC», una actividad que busca presentar y reconocer los proyectos innovadores que desarrollan los docentes de la región.",
+   "La feria pondrá en vitrina las iniciativas pedagógicas que incorporan tecnologías digitales, con el objetivo de fortalecer las prácticas en aula y mejorar los aprendizajes de los estudiantes.",
+   "Los organizadores convocan a los docentes de Puno a participar con sus proyectos, que serán presentados y reconocidos durante el certamen."
   ],
   "datos": [
    "II Feria de Proyectos de Innovación Educativa con Tecnologías Digitales «Docente TEC»",
@@ -696,14 +655,14 @@
   "fecha": "2026-12-05T21:00:00",
   "imagen": null,
   "foco": null,
-  "pie": "Puno será sede de feria Docente TEC",
+  "pie": "Puno será sede de la feria Docente TEC",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 4,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -753,19 +712,15 @@
  {
   "id": 1839,
   "slug": "nikita-palma-bronquitis-aguda-tras-dias-con-fiebre-alta",
-  "titular": "Nikita Palma: bronquitis aguda tras días con fiebre alta",
+  "titular": "Nikita Palma: bronquitis aguda tras días con fiebre",
   "bajada": "La ex Miss Latinoamérica 2021 sospechó dengue y neumonía, pero los exámenes confirmaron otro diagnóstico.",
-  "antetitulo": "MODELO COMPARTIÓ SU CASO CON SEGUIDORES EN REDES",
+  "antetitulo": "LA MODELO CONTÓ SU CASO EN REDES SOCIALES",
   "lugar": "",
   "cuerpo": [
    "La modelo Nikita Palma, ex Miss Latinoamérica 2021, preocupó a sus seguidores al mostrar desde una clínica cómo la atendían tras varios días de fiebre y malestar. Los médicos le hicieron diversos exámenes para descartar enfermedades graves.",
-   "A través de sus historias de Instagram, Palma mostró el momento en que era nebulizada. Contó que los especialistas sospechaban desde dengue hasta neumonía. “Nunca en mi vida me habían nebulizado, ni había tenido tantos días de fiebre, ni me habían hecho tantos exámenes”, escribió.",
-   "## EL DIAGNÓSTICO",
-   "Tras las pruebas, el diagnóstico fue bronquitis aguda, una condición respiratoria que la obligó a suspender temporalmente sus actividades. “Estoy ahora en casa recuperándome poco a poco, pero no les deseo a nadie que este virus que está en el ambiente, al mismo estilo que el COVID-19, los toque”, expresó.",
-   "La modelo, integrante del programa ‘Esto es guerra’, también cuestionó la atención que recibió en una visita previa a la misma clínica. “Hace dos días vine a la misma clínica de madrugada y el médico que me atendió solo me mandó paracetamol... lo que hizo que empeorara todo”, afirmó.",
-   "## SU MENSAJE",
-   "Palma recomendó a sus seguidores tomar bebidas tibias, abrigarse, secarse el cabello si se bañan de noche y buscar un buen doctor.",
-   "Agradeció el apoyo recibido y cerró con optimismo: “Gracias a quienes han estado pendientes de mí, por sus mensajes y su apoyo. Regresamos con fuerza, porque si este bicho no me mató, una sentencia tampoco”."
+   "En sus historias de Instagram, Palma mostró el momento en que era nebulizada. Contó que los especialistas sospechaban desde dengue hasta neumonía. “Nunca en mi vida me habían nebulizado, ni había tenido tantos días de fiebre, ni me habían hecho tantos exámenes”, escribió.",
+   "Tras las pruebas, el diagnóstico fue bronquitis aguda, una condición respiratoria que la obligó a suspender temporalmente sus actividades. “Estoy ahora en casa recuperándome poco a poco”, expresó.",
+   "La modelo también cuestionó la atención en una visita previa a la misma clínica. “Hace dos días vine a la misma clínica de madrugada y el médico que me atendió solo me mandó paracetamol... lo que hizo que empeorara todo”, afirmó."
   ],
   "datos": [
    "Diagnóstico: bronquitis aguda",
@@ -778,16 +733,16 @@
   "fecha": "2026-12-05T19:50:00",
   "imagen": "img/noticias/n1839-735531b3.jpg",
   "foco": "45% 30%",
-  "pie": "Nikita Palma: bronquitis aguda tras días con fiebre alta",
+  "pie": "Nikita Palma: bronquitis aguda tras días con fiebre",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 2,
+  "impacto": 1,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1839-e7eadbe6.jpg"
+  "imagen_compartir": "img/compartir/n1839-25a916f4.jpg"
  },
  {
   "id": 1949,
@@ -940,19 +895,20 @@
  {
   "id": 1945,
   "slug": "psicologa-pide-a-padres-involucrarse-para-frenar-violencia-escolar",
-  "titular": "Psicóloga pide a padres involucrarse para frenar violencia escolar",
-  "bajada": "Sostiene que el acompañamiento familiar en cada etapa del desarrollo es clave para prevenir agresiones entre escolares.",
-  "antetitulo": "VIOLENCIA ESCOLAR EN PUNO",
+  "titular": "Psicóloga: la violencia escolar se frena desde el hogar",
+  "bajada": "La especialista sostiene que el acompañamiento de los padres en cada etapa del desarrollo es clave para prevenir agresiones entre escolares.",
+  "antetitulo": "ESPECIALISTA ADVIERTE SOBRE LA VIOLENCIA ENTRE ESCOLARES",
   "lugar": "Puno",
   "cuerpo": [
    "La violencia escolar debe abordarse desde el hogar y no solo en las aulas, advirtió una psicóloga, quien subrayó la importancia del acompañamiento de los padres en cada etapa del desarrollo de sus hijos.",
-   "La especialista señaló que el rol de la familia es fundamental para el desarrollo integral de los menores y para prevenir conductas agresivas en la escuela.",
-   "Según su planteamiento, el seguimiento cercano de los padres permite detectar a tiempo cambios de conducta y atenderlos antes de que deriven en episodios de violencia entre escolares."
+   "La especialista señaló que el rol de la familia es fundamental para el desarrollo integral de los menores y para prevenir conductas agresivas en la escuela. Desde su planteamiento, la formación en casa influye directamente en cómo los niños y adolescentes se relacionan con sus compañeros.",
+   "El seguimiento cercano de los padres, según explicó, permite detectar a tiempo cambios de conducta y atenderlos antes de que deriven en episodios de violencia entre escolares.",
+   "La psicóloga planteó que la prevención no recae solo en los colegios: requiere que las familias se involucren de manera constante en la vida de sus hijos, en cada etapa de su crecimiento."
   ],
   "datos": [
-   "La violencia escolar debe abordarse desde el hogar",
+   "La violencia escolar debe abordarse desde el hogar y no solo en las aulas",
    "El acompañamiento de los padres es clave en cada etapa del desarrollo",
-   "El rol de la familia es fundamental para el desarrollo integral de los hijos"
+   "El seguimiento cercano permite detectar a tiempo cambios de conducta"
   ],
   "tema": "Sociedad",
   "seccion": "sociedad",
@@ -960,7 +916,7 @@
   "fecha": "2026-12-05T17:48:00",
   "imagen": "img/noticias/n1945-ead63d1e.jpg",
   "foco": "52% 30%",
-  "pie": "Psicóloga pide a padres involucrarse para frenar violencia escolar",
+  "pie": "Psicóloga: la violencia escolar se frena desde el hogar",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -969,7 +925,7 @@
   "edicion": 15,
   "impacto": 4,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1945-032b0235.jpg"
+  "imagen_compartir": "img/compartir/n1945-79a9acea.jpg"
  },
  {
   "id": 1946,
@@ -1039,7 +995,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1944-6cae62e6.jpg"
  },
@@ -1116,14 +1072,16 @@
   "id": 1938,
   "slug": "indeci-advierte-que-la-sequia-amenaza-el-forraje-en-puno",
   "titular": "Indeci advierte que la sequía amenaza el forraje en Puno",
-  "bajada": "La UNA Puno y Defensa Civil coordinan acciones ante El Niño. La falta de lluvias pondría en riesgo la seguridad alimentaria.",
-  "antetitulo": "AUTORIDADES COORDINAN ANTE EL DÉFICIT DE LLUVIAS EN LA REGIÓN",
+  "bajada": "La falta de lluvias pondría en riesgo la producción pecuaria y agrícola y la seguridad alimentaria de las familias de la región.",
+  "antetitulo": "UNA PUNO E INDECI COORDINAN ACCIONES ANTE EL NIÑO",
   "lugar": "Puno",
   "cuerpo": [
-   "La Universidad Nacional del Altiplano (UNA Puno) y el Instituto Nacional de Defensa Civil (Indeci) coordinan acciones de prevención frente a la sequía y al fenómeno El Niño. El rector Dante Atilio Salas Ávila y el director regional de Indeci, Javier Pampamallco Choque, se reunieron con la participación del vicerrector académico Javier Mamani Paredes.",
-   "Salas informó que la universidad aporta modelos de predicción del clima, equipos de monitoreo y redes de investigación de sus facultades de ingeniería y ciencias agrarias, donde se estudian las lluvias y las sequías en Puno.",
-   "Pampamallco señaló que las municipalidades y el Gobierno Regional cuentan con recursos del Programa Presupuestal 0068 y bienes de ayuda humanitaria para atender emergencias. Advirtió que la insuficiencia de lluvias podría reducir la producción de forraje y de alimentos de pan llevar, y afectaría a las familias dedicadas a la actividad pecuaria y agrícola.",
-   "Ambas autoridades coincidieron en integrar esfuerzos con los gobiernos locales y las entidades de defensa civil."
+   "La Universidad Nacional del Altiplano (UNA Puno) y el Instituto Nacional de Defensa Civil (Indeci) de Puno coordinan acciones de prevención frente a la sequía y los efectos del fenómeno El Niño en la región. El rector Dante Atilio Salas Ávila y el director regional de Indeci, Javier Pampamallco Choque, se reunieron para articular esas medidas, con la participación del vicerrector académico Javier Mamani Paredes.",
+   "## EL APORTE DE LA UNIVERSIDAD",
+   "Salas informó que la UNA Puno, a través de la Sub Unidad de Seguridad y Salud en el Trabajo y Gestión del Riesgo de Desastres, trabaja con Indeci para enfrentar la emergencia por falta de agua asociada al fenómeno. La universidad aporta modelos de predicción del clima, equipos de monitoreo y redes de investigación de sus facultades de ingeniería y ciencias agrarias, donde se estudian las lluvias y las sequías en Puno.",
+   "## RIESGO PARA LAS FAMILIAS",
+   "Pampamallco señaló que las municipalidades y el Gobierno Regional de Puno cuentan con recursos del Programa Presupuestal 0068 y bienes de ayuda humanitaria para atender posibles emergencias. Advirtió, sin embargo, que la insuficiencia de lluvias podría reducir la producción de forraje y de alimentos de pan llevar. Esto afectaría directamente a las familias dedicadas a la actividad pecuaria y agrícola, y pondría en peligro la seguridad alimentaria regional.",
+   "Ambas autoridades coincidieron en la necesidad de integrar esfuerzos entre la universidad, los gobiernos locales y las entidades de defensa civil para fortalecer la respuesta ante los efectos del fenómeno El Niño."
   ],
   "datos": [
    "Reunión entre el rector Dante Atilio Salas Ávila y el director regional de Indeci, Javier Pampamallco Choque",
@@ -1144,9 +1102,44 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 5,
+  "impacto": 6,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1938-de479f40.jpg"
+ },
+ {
+  "id": 1813,
+  "slug": "muere-enfermera-atropellada-en-la-salida-a-puno",
+  "titular": "Muere enfermera atropellada en la salida a Puno",
+  "bajada": "Gledely Quispe Yapu, de 22 años, falleció mientras el serenazgo la auxiliaba. Su familia busca un Kia rojo que huyó.",
+  "antetitulo": "FAMILIARES BUSCAN AL CONDUCTOR DE UN KIA ROJO QUE HUYÓ",
+  "lugar": "Juliaca",
+  "cuerpo": [
+   "Gledely Cresly Quispe Yapu, técnica en enfermería de 22 años, murió atropellada por un Kia rojo que se dio a la fuga la noche del miércoles 2 de diciembre en la salida a Puno, a la altura del ingreso a Hábitat, en Juliaca. El hecho ocurrió entre las 6:45 y las 7:00 p. m.",
+   "Durante una ronda preventiva, el serenazgo recibió el pedido de apoyo de Pedro Quispe Quispe (62), padre de la joven. Los serenos la llevaron a Emergencia del Hospital Carlos Monge Medrano, pero, según sus familiares, falleció mientras era auxiliada.",
+   "La familia pide a quienes vieron el vehículo o tengan cámaras de videovigilancia que se comuniquen de inmediato. Los números habilitados son 942247698 y 920 631 121, este último para comunicaciones reservadas."
+  ],
+  "datos": [
+   "Vehículo Kia rojo que huyó tras el atropello del miércoles 2 de diciembre",
+   "Víctima: Gledely Cresly Quispe Yapu, 22 años, técnica en enfermería",
+   "Lugar: salida Puno, ingreso a Hábitat, entre 6:45 y 7:00 p. m.",
+   "Teléfonos: 942247698 y 920 631 121 (reservado)"
+  ],
+  "tema": "Seguridad/Policiales",
+  "seccion": "seguridad",
+  "ambito": "LOCAL",
+  "fecha": "2026-12-05T14:03:00",
+  "imagen": "img/noticias/n1813-b60b5ae9.jpg",
+  "foco": "51% 60%",
+  "pie": "Muere enfermera atropellada en la salida a Puno",
+  "credito": "",
+  "medios": [],
+  "fuentes": 1,
+  "enlaces": [],
+  "boletin": 15,
+  "edicion": 15,
+  "impacto": 10,
+  "fijada": false,
+  "imagen_compartir": "img/compartir/n1813-7c0843f4.jpg"
  },
  {
   "id": 1934,
@@ -1219,6 +1212,42 @@
   "imagen_compartir": "img/compartir/n1886-1daca08f.jpg"
  },
  {
+  "id": 1923,
+  "slug": "i-e-s-crfa-lupakas-de-juli-se-corona-bicampeon-del-xiv-concurso-de-sikuris",
+  "titular": "CRFA Lupakas es bicampeón de sikuris; UNAJ compite",
+  "bajada": "El colegio de Juli revalidó el título del certamen, mientras las diez escuelas de la UNAJ concursaron en el cerro Huaynarroque.",
+  "antetitulo": "CERTÁMENES DE SIKURIS EN JULI Y JULIACA",
+  "lugar": "Juli y Juliaca",
+  "cuerpo": [
+   "La I.E.S. CRFA Lupakas, de Juli, ganó el XIV Concurso de Sikuris – Juli 2026 y revalidó el título de la edición anterior. En Juliaca, las diez escuelas profesionales de la Universidad Nacional de Juliaca (UNAJ) compitieron el viernes 4 de diciembre en el IX Concurso de Sikuris.",
+   "El certamen universitario se realizó en la explanada del cerro Huaynarroque, en el marco del centenario de la provincia de San Román. Se realiza desde hace nueve años y busca fortalecer la identidad cultural y la integración estudiantil.",
+   "La rectora, Vilma Sarmientos, afirmó que la música y las danzas tradicionales son fundamentales para preservar las raíces y fortalecer la integración de las culturas quechua y aimara. Un jurado calificador definirá a los ganadores de los premios y trofeos."
+  ],
+  "datos": [
+   "XIV Concurso de Sikuris – Juli 2026: bicampeona la I.E.S. CRFA Lupakas",
+   "IX Concurso de Sikuris UNAJ, 4 de diciembre, cerro Huaynarroque, Juliaca",
+   "Participaron las diez escuelas profesionales de la UNAJ",
+   "Resolución de Alcaldía N.° 395-2026-MPSR-J/A entregada por el regidor Juan Benique Quispe",
+   "Estudiantes de Gestión Pública participaron en un pasacalle de sikuris"
+  ],
+  "tema": "Cultura",
+  "seccion": "cultura",
+  "ambito": "REGIONAL",
+  "fecha": "2026-12-05T14:02:00",
+  "imagen": "img/noticias/n1923-9dd3d1bd.jpg",
+  "foco": "43% 41%",
+  "pie": "CRFA Lupakas es bicampeón de sikuris; UNAJ compite",
+  "credito": "",
+  "medios": [],
+  "fuentes": 1,
+  "enlaces": [],
+  "boletin": 15,
+  "edicion": 15,
+  "impacto": 4,
+  "fijada": false,
+  "imagen_compartir": "img/compartir/n1923-66afde91.jpg"
+ },
+ {
   "id": 1930,
   "slug": "corte-de-puno-pide-concluir-sede-en-salcedo",
   "titular": "Corte de Puno pide concluir sede en Salcedo",
@@ -1285,38 +1314,37 @@
   "imagen_compartir": "img/compartir/n1926-f990e32e.jpg"
  },
  {
-  "id": 1923,
-  "slug": "i-e-s-crfa-lupakas-de-juli-se-corona-bicampeon-del-xiv-concurso-de-sikuris",
-  "titular": "I.E.S. CRFA Lupakas de Juli se corona bicampeón del XIV Concurso de Sikuris",
-  "bajada": "La institución educativa revalidó el título obtenido en la edición anterior del certamen realizado en Juli.",
-  "antetitulo": "FESTIVAL DE SIKURIS EN JULI",
-  "lugar": "Juli",
+  "id": 1924,
+  "slug": "ugel-san-roman-prohibe-bailes-de-promocion",
+  "titular": "UGEL San Román prohíbe bailes de promoción",
+  "bajada": "La disposición rige en los colegios de Juliaca y del resto de la provincia para evitar gastos adicionales a los padres.",
+  "antetitulo": "MEDIDA BUSCA AHORRAR A LAS FAMILIAS",
+  "lugar": "Juliaca",
   "cuerpo": [
-   "La Institución Educativa Secundaria (I.E.S.) CRFA Lupakas, de Juli, se consagró bicampeona del XIV Concurso de Sikuris – Juli 2026, al revalidar el título que había logrado en la edición anterior del certamen.",
-   "El logro generó orgullo y alegría en la comunidad educativa de la institución, que celebró el nuevo primer lugar en una de las competencias de sikuris más importantes de la provincia de Chucuito.",
-   "Con este resultado, la I.E.S. CRFA Lupakas reafirma su presencia en el concurso y suma un nuevo título a su palmarés en el certamen juliano."
+   "La Unidad de Gestión Educativa Local (UGEL) San Román prohibió los bailes de promoción en los colegios de Juliaca y del resto de la provincia, para evitar gastos adicionales a las familias.",
+   "La entidad exhortó a las instituciones educativas a acatar la medida y a evitar cualquier actividad que implique desembolsos para los padres de familia."
   ],
   "datos": [
-   "XIV Concurso de Sikuris – Juli 2026",
-   "I.E.S. CRFA Lupakas – Juli",
-   "Bicampeonato"
+   "La UGEL San Román prohibió los bailes de promoción en colegios de su jurisdicción",
+   "La medida busca evitar gastos adicionales a los padres de familia",
+   "La disposición rige en Juliaca y el resto de la provincia de San Román"
   ],
-  "tema": "Cultura",
-  "seccion": "cultura",
+  "tema": "Educación",
+  "seccion": "educacion",
   "ambito": "REGIONAL",
-  "fecha": "2026-12-05T12:37:00",
-  "imagen": "img/noticias/n1923-92a85b56.jpg",
-  "foco": "37% 90%",
-  "pie": "I.E.S. CRFA Lupakas de Juli se corona bicampeón del XIV Concurso de Sikuris",
+  "fecha": "2026-12-05T12:42:00",
+  "imagen": "img/noticias/n1924-4b10b6fd.jpg",
+  "foco": "44% 35%",
+  "pie": "UGEL San Román prohíbe bailes de promoción",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 3,
+  "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1923-d6125a36.jpg"
+  "imagen_compartir": "img/compartir/n1924-c74e35cc.jpg"
  },
  {
   "id": 1829,
@@ -1348,7 +1376,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 8,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1829-c1b723fb.jpg"
  },
@@ -1381,7 +1409,7 @@
   "enlaces": [],
   "boletin": 15,
   "edicion": 15,
-  "impacto": 5,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1908-3cacc4f9.jpg"
  }
