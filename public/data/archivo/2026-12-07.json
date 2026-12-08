@@ -2,17 +2,17 @@
  {
   "id": 2045,
   "slug": "minam-pone-en-marcha-radar-para-monitorear-lluvias-en-cuencas-del-rimac-lurin-y-",
-  "titular": "Minam pone en marcha radar para monitorear lluvias en cuencas del Rímac, Lurín y Chillón",
-  "bajada": "El titular del sector, Vladimiro Huaroc, lideró la puesta en marcha del equipo instalado en Huarochirí.",
-  "antetitulo": "MONITOREO DE LLUVIAS EN LIMA",
+  "titular": "Minam activa radar SOPHy para vigilar lluvias en tres cuencas",
+  "bajada": "El ministro Vladimiro Huaroc lideró la puesta en marcha del equipo, que seguirá las precipitaciones en los ríos Rímac, Lurín y Chillón.",
+  "antetitulo": "EQUIPO INSTALADO EN LA PROVINCIA DE HUAROCHIRÍ",
   "lugar": "Huarochirí",
   "cuerpo": [
-   "El Ministerio del Ambiente (Minam) puso en marcha el radar SOPHy, un equipo que monitoreará las lluvias en las cuencas de los ríos Rímac, Lurín y Chillón. La instalación del sistema se ubica en la provincia de Huarochirí.",
+   "El Ministerio del Ambiente (Minam) puso en marcha el radar SOPHy, un equipo que monitoreará las lluvias en las cuencas de los ríos Rímac, Lurín y Chillón. El sistema está instalado en la provincia de Huarochirí.",
    "El titular del Minam, Vladimiro Huaroc, lideró la puesta en marcha del radar. El equipo permitirá seguir el comportamiento de las precipitaciones en esas tres cuencas.",
-   "El monitoreo de lluvias en las cuencas del Rímac, Lurín y Chillón busca contar con información sobre las precipitaciones en la zona."
+   "El monitoreo busca contar con información sobre las precipitaciones en la zona. De esta manera, el radar aportará datos sobre las lluvias que caen en los territorios que abarcan los ríos Rímac, Lurín y Chillón."
   ],
   "datos": [
-   "Radar SOPHy monitorea las cuencas de los ríos Rímac, Lurín y Chillón",
+   "El radar SOPHy monitorea las cuencas de los ríos Rímac, Lurín y Chillón",
    "El equipo fue puesto en marcha en Huarochirí",
    "Vladimiro Huaroc, titular del Minam, lideró la actividad"
   ],
@@ -22,7 +22,7 @@
   "fecha": "2026-12-07T13:30:33",
   "imagen": "img/noticias/n2045-89d660e7.jpg",
   "foco": "49% 57%",
-  "pie": "Minam pone en marcha radar para monitorear lluvias en cuencas del Rímac, Lurín y Chillón",
+  "pie": "Minam activa radar SOPHy para vigilar lluvias en tres cuencas",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -31,7 +31,7 @@
   "edicion": null,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2045-2b3e32fb.jpg"
+  "imagen_compartir": "img/compartir/n2045-4e009756.jpg"
  },
  {
   "id": 2044,
@@ -95,7 +95,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -160,26 +160,28 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 3,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": "img/compartir/n2041-9e68e046.jpg"
  },
  {
   "id": 2040,
   "slug": "rio-chicama-llega-a-umbral-naranja-por-lluvias",
-  "titular": "Río Chicama llega a umbral naranja por lluvias",
-  "bajada": "Senamhi advierte riesgo de desbordes. Varias quebradas se activaron y dañaron vías vecinales en La Libertad.",
-  "antetitulo": "LLUVIAS EN LA PARTE ALTA DE LA CUENCA",
+  "titular": "Río Chicama alcanza umbral naranja por lluvias",
+  "bajada": "El Senamhi advierte riesgo de desbordes. Varias quebradas se activaron y dañaron vías vecinales en La Libertad.",
+  "antetitulo": "ALERTA POR EL AUMENTO DEL CAUDAL EN LA LIBERTAD",
   "lugar": "La Libertad",
   "cuerpo": [
-   "El río Chicama alcanzó el umbral naranja por las intensas lluvias en la parte alta de su cuenca, informó el Servicio Nacional de Meteorología e Hidrología (Senamhi), que advirtió riesgo de desbordes.",
-   "Varias quebradas se activaron y provocaron daños en vías vecinales de La Libertad."
+   "El río Chicama alcanzó el umbral naranja debido a las intensas lluvias registradas en la parte alta de su cuenca, en la región La Libertad. El Servicio Nacional de Meteorología e Hidrología (Senamhi) advirtió sobre el riesgo de desbordes en la zona.",
+   "Además del aumento del caudal, varias quebradas se activaron y provocaron daños en vías vecinales de la región.",
+   "Las autoridades mantienen la vigilancia sobre el caudal del río y las quebradas activadas. La población de las zonas cercanas debe tomar precauciones ante un posible desborde."
   ],
   "datos": [
    "El río Chicama alcanzó el umbral naranja",
    "Lluvias intensas en la parte alta de la cuenca",
    "Senamhi advierte riesgo de desbordes",
-   "Varias quebradas se activaron y dañaron vías vecinales"
+   "Varias quebradas se activaron y dañaron vías vecinales",
+   "Las autoridades vigilan el caudal del río y las quebradas"
   ],
   "tema": "Medio ambiente",
   "seccion": "ambiente",
@@ -187,16 +189,16 @@
   "fecha": "2026-12-07T13:24:56",
   "imagen": "img/noticias/n2040-8befb511.jpg",
   "foco": "48% 54%",
-  "pie": "Río Chicama llega a umbral naranja por lluvias",
+  "pie": "Río Chicama alcanza umbral naranja por lluvias",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 3,
+  "boletin": 16,
+  "edicion": 16,
+  "impacto": 4,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2040-669f20e9.jpg"
+  "imagen_compartir": "img/compartir/n2040-6fb68d32.jpg"
  },
  {
   "id": 2038,
@@ -264,21 +266,23 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 6,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": null
  },
  {
   "id": 2035,
   "slug": "aprueban-estudio-ambiental-del-tramo-1-del-anillo-vial-periferico",
-  "titular": "Aprueban estudio ambiental del Tramo 1 del Anillo Vial Periférico",
+  "titular": "Aprueban estudio ambiental del Tramo 1 del Anillo Vial",
   "bajada": "La obra comprende 8,7 kilómetros y conectará cuatro distritos; su ejecución está prevista para el primer semestre de 2027.",
-  "antetitulo": "MEGAPROYECTO VIAL EN LIMA Y CALLAO",
+  "antetitulo": "MEGAPROYECTO VIAL QUE CONECTARÁ LIMA Y CALLAO",
   "lugar": "Lima",
   "cuerpo": [
-   "El Tramo 1 del Anillo Vial Periférico, de 8,7 kilómetros, obtuvo la aprobación de su estudio ambiental, paso previo para el inicio de las obras que conectarán cuatro distritos de Lima y Callao.",
-   "Este tramo forma parte del megaproyecto de 34,8 kilómetros que unirá 12 distritos de ambas jurisdicciones. La ejecución de las obras está prevista para el primer semestre de 2027, de acuerdo con el cronograma informado anteriormente por el proyecto.",
-   "Con el estudio ambiental aprobado, el Tramo 1 queda habilitado para avanzar hacia la siguiente etapa de su desarrollo, que incluye la ejecución de las obras viales en los cuatro distritos que cubre su trazo."
+   "El Tramo 1 del Anillo Vial Periférico, de 8,7 kilómetros, obtuvo la aprobación de su estudio ambiental. Es el paso previo para el inicio de las obras que conectarán cuatro distritos de Lima y Callao.",
+   "Este tramo forma parte de un megaproyecto de 34,8 kilómetros que unirá 12 distritos de ambas jurisdicciones. La ejecución de las obras está prevista para el primer semestre de 2027, de acuerdo con el cronograma informado anteriormente por el proyecto.",
+   "## LA SIGUIENTE ETAPA",
+   "Con el estudio ambiental aprobado, el Tramo 1 queda habilitado para avanzar hacia la siguiente etapa de su desarrollo. Esta fase incluye la ejecución de las obras viales en los cuatro distritos que cubre su trazo.",
+   "El avance del Tramo 1 es el primer paso concreto de un proyecto que, en su conjunto, busca conectar 12 distritos de Lima y Callao a lo largo de 34,8 kilómetros."
   ],
   "datos": [
    "Tramo 1: 8,7 kilómetros",
@@ -292,7 +296,7 @@
   "fecha": "2026-12-07T13:22:00",
   "imagen": "img/noticias/n2035-a9e51dc4.jpg",
   "foco": "50% 38%",
-  "pie": "Aprueban estudio ambiental del Tramo 1 del Anillo Vial Periférico",
+  "pie": "Aprueban estudio ambiental del Tramo 1 del Anillo Vial",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -301,7 +305,7 @@
   "edicion": null,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2035-ccb57eb5.jpg"
+  "imagen_compartir": "img/compartir/n2035-559f3121.jpg"
  },
  {
   "id": 2036,
@@ -335,21 +339,20 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 3,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": null
  },
  {
   "id": 2034,
   "slug": "hallan-forado-droga-y-dinero-en-el-penal-de-ancon-ii",
-  "titular": "Hallan forado, droga y dinero en el penal de Ancón II",
+  "titular": "Hallan forado, droga y dinero en penal de Ancón II",
   "bajada": "El boquete fue encontrado junto al desagüe del patio del pabellón seis durante un operativo del INPE.",
-  "antetitulo": "OPERATIVO EN EL PENAL DE ANCÓN II",
+  "antetitulo": "OPERATIVO DEL INPE EN EL PENAL DE ANCÓN II",
   "lugar": "Ancón",
   "cuerpo": [
    "Un forado de grandes dimensiones fue hallado junto al desagüe del patio del pabellón seis del penal de Ancón II, durante un operativo del Instituto Nacional Penitenciario (INPE).",
-   "En la misma intervención se encontraron droga y dinero en el interior del establecimiento penitenciario.",
-   "El INPE no precisó de inmediato el tamaño exacto del boquete ni el destino que tendría, ni tampoco el monto del dinero ni el tipo y la cantidad de droga incautada."
+   "En la misma intervención se encontraron droga y dinero. El INPE no precisó el monto ni el tipo y la cantidad de droga incautada."
   ],
   "datos": [
    "Forado hallado junto al desagüe del patio del pabellón seis",
@@ -362,16 +365,16 @@
   "fecha": "2026-12-07T13:20:40",
   "imagen": "img/noticias/n2034-9f409a00.jpg",
   "foco": "48% 71%",
-  "pie": "Hallan forado, droga y dinero en el penal de Ancón II",
+  "pie": "Hallan forado, droga y dinero en penal de Ancón II",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 5,
+  "impacto": 6,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2034-c14d3dad.jpg"
+  "imagen_compartir": "img/compartir/n2034-3163a11c.jpg"
  },
  {
   "id": 2033,
@@ -412,20 +415,24 @@
  {
   "id": 2032,
   "slug": "delincuentes-disparan-contra-bus-en-el-rimac-y-el-chofer-sobrevive",
-  "titular": "Delincuentes disparan contra bus en el Rímac y el chofer sobrevive",
-  "bajada": "Los transportistas de la empresa La Bala siguen trabajando pese a las amenazas y exigen resguardo policial.",
-  "antetitulo": "ATAQUE A UNIDAD DE TRANSPORTE EN EL RÍMAC",
+  "titular": "Sujeto dispara cuatro veces contra chofer en el Rímac",
+  "bajada": "El conductor salió ileso. Los transportistas de La Bala denuncian una carta extorsiva que exige S/ 25000 y piden resguardo policial.",
+  "antetitulo": "EXTORSIÓN Y BALAS CONTRA TRANSPORTE EN EL RÍMAC",
   "lugar": "Rímac",
   "cuerpo": [
-   "Un grupo de delincuentes disparó contra un bus de la empresa de transportes La Bala en el distrito del Rímac. El conductor de la unidad sobrevivió al ataque.",
-   "Pese a la agresión y a las amenazas recibidas, los transportistas de la empresa continúan prestando el servicio. Los trabajadores exigen protección policial para resguardar su integridad y la de los pasajeros.",
-   "El ataque se suma a las amenazas que vienen enfrentando los conductores de la zona, quienes reclaman mayor presencia de la Policía Nacional en sus rutas."
+   "Un sujeto encapuchado disparó cuatro veces contra el chofer de un bus de la empresa La Bala, en el sector Flor de Amancaes del Rímac. El conductor, que estaba estacionado en su unidad, salió ileso.",
+   "Según los transportistas, la empresa recibió una carta extorsiva que exige S/ 25000, acompañada de cuatro proyectiles. Meses antes, otra banda les habría pedido S/ 15000.",
+   "No había policías en el paradero donde ocurrió el ataque. Los transportistas piden a la Policía Nacional resguardo y que se investigue a la banda que los amenaza. Las unidades siguen en servicio."
   ],
   "datos": [
    "Delincuentes dispararon contra un bus de la empresa La Bala",
    "El chofer sobrevivió al ataque",
    "Los transportistas continúan trabajando pese a las amenazas",
-   "Piden protección policial"
+   "Piden protección policial",
+   "Ataque en el sector Flor de Amancaes por un sujeto encapuchado que disparó cuatro veces; el chofer estaba estacionado",
+   "Carta extorsiva con exigencia de S/ 25000 acompañada de cuatro proyectiles",
+   "Amenaza previa de otra banda que habría exigido S/ 15000 meses antes",
+   "Ausencia de policías en el paradero donde ocurrió el ataque"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -433,31 +440,29 @@
   "fecha": "2026-12-07T13:20:38",
   "imagen": "img/noticias/n2032-e30efa86.jpg",
   "foco": "50% 38%",
-  "pie": "Delincuentes disparan contra bus en el Rímac y el chofer sobrevive",
+  "pie": "Sujeto dispara cuatro veces contra chofer en el Rímac",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 6,
+  "impacto": 7,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2032-e697e452.jpg"
+  "imagen_compartir": "img/compartir/n2032-4171c182.jpg"
  },
  {
   "id": 2031,
   "slug": "melcochita-se-somete-a-resonancia-cerebral-por-mareos-recurrentes",
-  "titular": "Melcochita se somete a resonancia cerebral por mareos recurrentes",
-  "bajada": "El médico detectó una imagen en la zona frontal de su cerebro que requiere estudios complementarios; aún no tiene diagnóstico definitivo",
+  "titular": "Melcochita se hace resonancia cerebral por mareos",
+  "bajada": "El médico detectó una imagen en la zona frontal de su cerebro; aún no hay diagnóstico definitivo.",
   "antetitulo": "SALUD DEL CÓMICO Y SONERO PERUANO",
   "lugar": "",
   "cuerpo": [
-   "Pablo Villanueva, conocido artísticamente como Melcochita, se sometió a una resonancia cerebral tras padecer mareos recurrentes y aún no cuenta con un diagnóstico médico definitivo. El artista recibió una primera evaluación de las imágenes, pero deberá completar nuevos estudios para conocer qué origina sus molestias.",
-   "Según declaraciones del propio cómico y sonero, el médico detectó una imagen en la zona frontal de su cerebro que requiere una revisión más amplia. Por ese motivo, el especialista le indicó que debe continuar con las pruebas.",
-   "Villanueva explicó que los episodios de mareos aparecen sobre todo al incorporarse o ponerse de pie, situación que lo impulsó a buscar atención médica para descartar cualquier problema. El hallazgo de la resonancia todavía no permite establecer una conclusión sobre su estado de salud; los próximos exámenes deberán determinar si la imagen observada tiene relación con los síntomas que describió.",
-   "El artista no precisó qué tipo de pruebas le solicitaron ni cuándo tendrá los resultados. Tampoco informó si recibió alguna indicación médica adicional mientras espera completar las evaluaciones.",
-   "En medio de las consultas y exámenes, Melcochita se refirió al apoyo de su pareja, Heydi Amado. “Sí, está pendiente de mí y me cuida. Estoy feliz con ella”, expresó el cómico.",
-   "A sus 90 años, Villanueva continúa vinculado a la música y a la comedia, actividades que marcaron su carrera. Por el momento seguirá las indicaciones médicas y aguardará los resultados de los nuevos análisis, que permitirán conocer qué representa el hallazgo detectado en su cerebro y si guarda relación con los mareos que ha experimentado."
+   "Pablo Villanueva, conocido como Melcochita, se sometió a una resonancia cerebral tras sufrir mareos recurrentes y aún no tiene un diagnóstico médico definitivo. El artista recibió una primera evaluación de las imágenes, pero deberá completar nuevos estudios para conocer qué origina sus molestias.",
+   "Según declaró el propio cómico y sonero, el médico detectó una imagen en la zona frontal de su cerebro que requiere una revisión más amplia. Por ello, el especialista le indicó que continúe con las pruebas.",
+   "Villanueva explicó que los mareos aparecen sobre todo al incorporarse o ponerse de pie, lo que lo llevó a buscar atención médica. No precisó qué pruebas le solicitaron ni cuándo tendrá los resultados.",
+   "Sobre el apoyo de su pareja, Heydi Amado, dijo: “Sí, está pendiente de mí y me cuida. Estoy feliz con ella”. A sus 90 años, el artista seguirá las indicaciones médicas y esperará los nuevos análisis."
   ],
   "datos": [
    "Melcochita se sometió a una resonancia cerebral por mareos recurrentes",
@@ -473,7 +478,7 @@
   "fecha": "2026-12-07T13:20:00",
   "imagen": "img/noticias/n2031-f001cc28.jpg",
   "foco": "56% 40%",
-  "pie": "Melcochita se somete a resonancia cerebral por mareos recurrentes",
+  "pie": "Melcochita se hace resonancia cerebral por mareos",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -482,23 +487,24 @@
   "edicion": null,
   "impacto": 2,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2031-c6730999.jpg"
+  "imagen_compartir": "img/compartir/n2031-ac1c5629.jpg"
  },
  {
   "id": 2030,
   "slug": "kevin-diaz-vuelve-a-eeg-y-katia-palma-le-lanza-advertencia",
-  "titular": "Kevin Díaz vuelve a EEG y Katia Palma le lanza advertencia",
-  "bajada": "La conductora recibió al enamorado de Onelia Molina con un mensaje directo en su reingreso al programa.",
-  "antetitulo": "REGRESO DE KEVIN DÍAZ AL REALITY",
+  "titular": "Katia Palma advierte a Kevin Díaz en su regreso a EEG",
+  "bajada": "La conductora recibió al enamorado de Onelia Molina con un mensaje directo durante su presentación en el espacio de competencia.",
+  "antetitulo": "REINGRESO AL PROGRAMA DE COMPETENCIA EEG",
   "lugar": "",
   "cuerpo": [
    "Kevin Díaz regresó al programa EEG y la conductora Katia Palma le lanzó una fuerte advertencia durante su presentación.",
-   "La conductora le dio una particular bienvenida al enamorado de Onelia Molina, en un momento que marcó su reingreso al espacio de competencia."
+   "La conductora le dio una particular bienvenida al enamorado de Onelia Molina, en un momento que marcó su reingreso al espacio de competencia.",
+   "El retorno de Díaz se produjo en el marco de una nueva jornada del desafío, identificada como la edición 14. Palma fue quien lo recibió frente a las cámaras, en un encuentro que se dio apenas el participante volvió a escena."
   ],
   "datos": [
-   "Kevin Díaz regresó a EEG",
-   "Katia Palma es conductora del programa",
-   "Onelia Molina es pareja de Kevin Díaz"
+   "Kevin Díaz regresó al programa EEG",
+   "Katia Palma es la conductora que le dio la bienvenida y le lanzó una advertencia",
+   "Onelia Molina es la pareja de Kevin Díaz"
   ],
   "tema": "Cultura",
   "seccion": "cultura",
@@ -506,7 +512,7 @@
   "fecha": "2026-12-07T13:18:47",
   "imagen": "img/noticias/n2030-e450f036.jpg",
   "foco": "47% 27%",
-  "pie": "Kevin Díaz vuelve a EEG y Katia Palma le lanza advertencia",
+  "pie": "Katia Palma advierte a Kevin Díaz en su regreso a EEG",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -515,7 +521,7 @@
   "edicion": null,
   "impacto": 1,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2030-5aa3590d.jpg"
+  "imagen_compartir": "img/compartir/n2030-6889046e.jpg"
  },
  {
   "id": 2029,
@@ -622,19 +628,18 @@
  {
   "id": 2027,
   "slug": "municipalidad-de-san-roman-iza-el-pabellon-nacional-y-la-bandera-de-juliaca",
-  "titular": "Municipalidad de San Román iza el Pabellón Nacional y la Bandera de Juliaca",
-  "bajada": "El acto interno, encabezado por la Gerencia de Desarrollo Social, reunió a servidores municipales al inicio de la semana.",
-  "antetitulo": "ACTIVIDAD CÍVICA EN LA MUNICIPALIDAD DE SAN ROMÁN",
+  "titular": "Servidores de San Román izan la Bandera de Juliaca",
+  "bajada": "La Gerencia de Desarrollo Social encabezó el acto, realizado al inicio de la semana junto con subgerencias y oficinas.",
+  "antetitulo": "ACTO CÍVICO INTERNO EN LA COMUNA PROVINCIAL",
   "lugar": "Juliaca",
   "cuerpo": [
-   "La Municipalidad Provincial de San Román – Juliaca realizó el izamiento interno del Pabellón Nacional y la Bandera de Juliaca, en un acto cívico que contó con la participación de los servidores municipales.",
-   "La ceremonia fue encabezada por la Gerencia de Desarrollo Social, junto con las subgerencias y oficinas correspondientes, y se desarrolló al inicio de la semana como muestra de respeto a los símbolos patrios y a la identidad juliaqueña.",
-   "La actividad forma parte de las acciones cívicas que la comuna desarrolla para fortalecer la identidad local entre sus trabajadores."
+   "La Municipalidad Provincial de San Román – Juliaca realizó el izamiento interno del Pabellón Nacional y la Bandera de Juliaca, en un acto cívico con participación de los servidores municipales.",
+   "La Gerencia de Desarrollo Social encabezó la ceremonia, junto con las subgerencias y oficinas, como muestra de respeto a los símbolos patrios y a la identidad juliaqueña."
   ],
   "datos": [
    "Izamiento interno del Pabellón Nacional y la Bandera de Juliaca",
    "Encabezado por la Gerencia de Desarrollo Social",
-   "Participación de servidores municipales"
+   "Participaron subgerencias, oficinas y servidores municipales"
   ],
   "tema": "Sociedad",
   "seccion": "sociedad",
@@ -642,16 +647,16 @@
   "fecha": "2026-12-07T13:16:28",
   "imagen": "img/noticias/n2027-20151470.jpg",
   "foco": "50% 38%",
-  "pie": "Municipalidad de San Román iza el Pabellón Nacional y la Bandera de Juliaca",
+  "pie": "Servidores de San Román izan la Bandera de Juliaca",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 2,
+  "boletin": 16,
+  "edicion": 16,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2027-ca270830.jpg"
+  "imagen_compartir": "img/compartir/n2027-bd6478c8.jpg"
  },
  {
   "id": 2026,
@@ -684,7 +689,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -773,18 +778,23 @@
  {
   "id": 2022,
   "slug": "onpe-publica-avances-de-la-segunda-eleccion-regional",
-  "titular": "ONPE publica avances de la segunda elección regional",
-  "bajada": "El organismo electoral actualiza los resultados oficiales conforme procesa las actas de la segunda vuelta regional.",
+  "titular": "ONPE difunde avances del conteo en 15 regiones",
+  "bajada": "Puno es una de las regiones donde se elige gobernador. Más de 12 millones de electores estaban habilitados el domingo 6 de diciembre.",
   "antetitulo": "SEGUNDA ELECCIÓN REGIONAL 2026: CONTEO OFICIAL EN CURSO",
   "lugar": "",
   "cuerpo": [
-   "La Oficina Nacional de Procesos Electorales (ONPE) publica de forma progresiva los resultados oficiales de la Segunda Elección Regional 2026. Los datos se difunden conforme avanza el conteo.",
-   "El organismo electoral informa los avances a medida que se procesan las actas de la segunda vuelta regional. Los resultados oficiales se actualizan de manera gradual, por lo que las cifras cambian con cada nueva publicación.",
-   "La ciudadanía puede seguir la publicación progresiva de los resultados oficiales a cargo de la ONPE. El material disponible no precisa porcentajes de avance ni los candidatos que lideran el conteo en cada región."
+   "La Oficina Nacional de Procesos Electorales (ONPE) publica de forma progresiva los resultados oficiales de la Segunda Elección Regional 2026, realizada el domingo 6 de diciembre en 15 regiones, entre ellas Puno. Los avances se actualizan conforme se procesan las actas.",
+   "Estaban habilitados 12 474 107 electores para elegir gobernador y vicegobernador. La segunda vuelta se convocó porque, el 4 de octubre, ninguna organización superó el 30 % de los votos válidos. Ganará la fórmula que obtenga la mayoría simple y ejercerá en el periodo 2027-2030.",
+   "Las cifras iniciales son preliminares. El resultado definitivo se consolida tras resolver las actas observadas, y la proclamación corresponde al Jurado Nacional de Elecciones (JNE), que garantizó los resultados finales antes del 31 de diciembre."
   ],
   "datos": [
    "Segunda Elección Regional 2026",
-   "Resultados oficiales publicados de forma progresiva por la ONPE"
+   "Resultados oficiales publicados de forma progresiva por la ONPE",
+   "12 474 107 electores habilitados en 15 regiones, incluida Puno",
+   "Motivo de la segunda vuelta: ninguna fórmula superó el 30 % de votos válidos el 4 de octubre",
+   "Ganará la fórmula con mayoría simple y gobernará 2027-2030",
+   "Las cifras son preliminares; la proclamación corresponde al JNE",
+   "JNE: resultados finales antes del 31 de diciembre"
   ],
   "tema": "Política",
   "seccion": "politica",
@@ -792,34 +802,37 @@
   "fecha": "2026-12-07T13:11:00",
   "imagen": null,
   "foco": null,
-  "pie": "ONPE publica avances de la segunda elección regional",
+  "pie": "ONPE difunde avances del conteo en 15 regiones",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 5,
+  "impacto": 6,
   "fijada": false,
   "imagen_compartir": null
  },
  {
   "id": 2023,
   "slug": "camara-de-diputados-aprueba-aumento-de-la-cuota-peruana-en-el-fmi",
-  "titular": "Cámara de Diputados aprueba aumento de la cuota peruana en el FMI",
-  "bajada": "La iniciativa del BCR, respaldada con 82 votos a favor, pasa al Senado para seguir su curso legislativo",
-  "antetitulo": "TRÁMITE LEGISLATIVO CONTINÚA EN EL SENADO",
+  "titular": "Diputados aprueban elevar la cuota del Perú en el FMI",
+  "bajada": "La propuesta del Banco Central de Reserva logró 82 votos a favor, 13 en contra y 9 abstenciones.",
+  "antetitulo": "LA INICIATIVA DEL BCR PASA AHORA AL SENADO",
   "lugar": "",
   "cuerpo": [
    "La Cámara de Diputados aprobó el aumento de la cuota del Perú en el Fondo Monetario Internacional (FMI), una iniciativa presentada por el Banco Central de Reserva (BCR). La votación concluyó con 82 votos a favor, 13 en contra y 9 abstenciones.",
-   "Con el respaldo obtenido, la norma será remitida al Senado de la República para continuar su trámite legislativo. El monto exacto del aporte adicional aún no ha sido detallado en la información disponible.",
-   "El aumento de la cuota en el FMI implica una mayor participación del Perú en el organismo financiero internacional, lo que a su vez puede traducirse en un mayor acceso a financiamiento y una mayor influencia en las decisiones del fondo."
+   "Con ese respaldo, la norma será remitida al Senado de la República, donde continuará su trámite legislativo. Hasta ahora no se ha detallado el monto exacto del aporte adicional que asumiría el país.",
+   "## LO QUE IMPLICA",
+   "El aumento de la cuota supone una mayor participación del Perú en el organismo financiero internacional. Según se desprende de este tipo de medidas, ello puede traducirse en un mayor acceso a financiamiento y en una mayor influencia en las decisiones del fondo.",
+   "## LA VOTACIÓN",
+   "El resultado en la Cámara de Diputados fue de 82 votos a favor, 13 en contra y 9 abstenciones. Con esa mayoría, la iniciativa del BCR supera la primera etapa y queda a la espera de su debate en el Senado."
   ],
   "datos": [
-   "82 votos a favor",
-   "13 votos en contra",
-   "9 abstenciones",
-   "La norma pasa al Senado de la República"
+   "82 votos a favor, 13 en contra y 9 abstenciones",
+   "La iniciativa fue presentada por el BCR",
+   "La norma pasa al Senado de la República",
+   "El monto exacto del aporte adicional no ha sido detallado"
   ],
   "tema": "Economía",
   "seccion": "economia",
@@ -827,16 +840,16 @@
   "fecha": "2026-12-07T13:11:00",
   "imagen": "img/noticias/n2023-a45a879f.jpg",
   "foco": "50% 38%",
-  "pie": "Cámara de Diputados aprueba aumento de la cuota peruana en el FMI",
+  "pie": "Diputados aprueban elevar la cuota del Perú en el FMI",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 3,
+  "boletin": 16,
+  "edicion": 16,
+  "impacto": 4,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2023-fa62ca2a.jpg"
+  "imagen_compartir": "img/compartir/n2023-8be56bf3.jpg"
  },
  {
   "id": 2024,
@@ -876,15 +889,19 @@
  {
   "id": 1978,
   "slug": "jee-interviene-una-boda-en-puno-por-incumplir-la-ley-seca",
-  "titular": "JEE interviene una boda en Puno por incumplir la Ley Seca",
+  "titular": "JEE interviene una boda en Puno por la Ley Seca",
   "bajada": "Fiscalizadores llegaron a un salón del barrio Llavini tras una denuncia ciudadana. Los contrayentes aseguraron que no se consumía alcohol.",
   "antetitulo": "FISCALIZACIÓN DURANTE LA SEGUNDA ELECCIÓN REGIONAL",
   "lugar": "Puno",
   "cuerpo": [
    "Fiscalizadores del Jurado Electoral Especial (JEE) de Puno intervinieron una boda que se realizaba en un salón de eventos del barrio Llavini, tras una denuncia ciudadana por un presunto incumplimiento de la Ley Seca, vigente durante la Segunda Elección Regional.",
-   "Durante la intervención, los contrayentes señalaron que profesan la religión cristiana y que en la reunión no se consumía ningún tipo de bebida alcohólica. El personal electoral les indicó que la restricción también impedía realizar reuniones sociales mientras estuviera vigente.",
-   "El JEE buscaba exhortar a los asistentes a cumplir las disposiciones de la norma. Ante una eventual persistencia del evento, comunicó el hecho a la Fiscalía de Prevención del Delito.",
-   "En otra acción de fiscalización, el personal electoral retiró propaganda electoral dirigida contra un candidato, que había sido dejada en los exteriores del colegio San Ignacio de Loyola. El JEE Puno continúa con las labores de fiscalización para garantizar el cumplimiento de la normativa electoral durante la jornada."
+   "El personal electoral acudió al local con el propósito de exhortar a los asistentes a cumplir las disposiciones de la norma. Les recordó las restricciones sobre venta y consumo de bebidas alcohólicas que rigen durante la jornada electoral.",
+   "## LA RESPUESTA",
+   "Durante la intervención, los contrayentes señalaron que profesan la religión cristiana y que en su reunión no se consumía ningún tipo de bebida alcohólica. Sin embargo, el personal electoral les indicó que la restricción también impedía realizar reuniones sociales mientras estuviera vigente.",
+   "Ante una eventual persistencia del evento, el JEE comunicó el hecho a la Fiscalía de Prevención del Delito.",
+   "## OTRA ACCIÓN",
+   "En otra acción de fiscalización, el personal electoral retiró propaganda electoral dirigida contra un candidato, que había sido dejada en los exteriores del colegio San Ignacio de Loyola.",
+   "El JEE Puno informó que continúa desplegando acciones de fiscalización para garantizar el cumplimiento de la normativa electoral durante la jornada."
   ],
   "datos": [
    "Intervención en una boda en un salón de eventos del barrio Llavini, tras denuncia ciudadana",
@@ -899,7 +916,7 @@
   "fecha": "2026-12-07T13:10:09",
   "imagen": "img/noticias/n1978-a669546d.jpg",
   "foco": "63% 60%",
-  "pie": "JEE interviene una boda en Puno por incumplir la Ley Seca",
+  "pie": "JEE interviene una boda en Puno por la Ley Seca",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -908,7 +925,7 @@
   "edicion": 16,
   "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1978-a09cf4ee.jpg"
+  "imagen_compartir": "img/compartir/n1978-20dfbf2e.jpg"
  },
  {
   "id": 1913,
@@ -948,27 +965,27 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 9,
+  "impacto": 8,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1913-a3435da6.jpg"
  },
  {
   "id": 2021,
   "slug": "vehiculo-de-carga-se-incendia-en-la-panamericana-sur-y-genera-congestion-en-surc",
-  "titular": "Vehículo de carga se incendia en la Panamericana Sur y genera congestión en Surco",
-  "bajada": "El siniestro obligó al serenazgo a controlar el tránsito y alejar a otros vehículos de la zona de emergencia.",
-  "antetitulo": "INCENDIO DE VEHÍCULO DE CARGA EN LA PANAMERICANA SUR",
+  "titular": "Camión en llamas genera congestión en la Panamericana Sur",
+  "bajada": "El serenazgo de Surco controló el tránsito y alejó a otros vehículos de la zona del siniestro.",
+  "antetitulo": "EMERGENCIA EN UN TRAMO DE ALTO TRÁNSITO DE LIMA",
   "lugar": "Surco",
   "cuerpo": [
    "Un vehículo de carga se incendió en la Panamericana Sur, en el distrito de Surco, y provocó congestión en la vía. El siniestro movilizó a personal de serenazgo, que intentó controlar el tránsito y evitar que otros vehículos se acercaran a la zona de emergencia.",
-   "Las imágenes del vehículo envuelto en llamas dieron cuenta de la magnitud del incendio, ocurrido en un tramo de alto tránsito de la capital. Hasta el momento no se ha informado sobre las causas del fuego ni sobre posibles heridos.",
+   "Las imágenes del vehículo envuelto en llamas dieron cuenta de la magnitud del fuego, ocurrido en un tramo de alto tránsito de la capital. Hasta el momento no se ha informado sobre las causas del incendio ni sobre posibles heridos.",
    "El incidente generó congestión vehicular en la Panamericana Sur, por lo que se recomienda a los conductores tomar rutas alternas mientras se realizan las labores de emergencia en la zona."
   ],
   "datos": [
-   "Vehículo de carga se incendió en la Panamericana Sur",
-   "El hecho ocurrió en el distrito de Surco",
-   "Serenazgo controló el tránsito y alejó a otros vehículos",
-   "Se generó congestión vehicular en la vía"
+   "Un vehículo de carga se incendió en la Panamericana Sur, en Surco",
+   "El serenazgo controló el tránsito y alejó a otros vehículos",
+   "El incendio generó congestión vehicular",
+   "No se informó sobre causas ni heridos"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -976,7 +993,7 @@
   "fecha": "2026-12-07T13:07:00",
   "imagen": "img/noticias/n2021-9042dc7d.jpg",
   "foco": "50% 38%",
-  "pie": "Vehículo de carga se incendia en la Panamericana Sur y genera congestión en Surco",
+  "pie": "Camión en llamas genera congestión en la Panamericana Sur",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -985,19 +1002,22 @@
   "edicion": null,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2021-0a51d0a6.jpg"
+  "imagen_compartir": "img/compartir/n2021-acc2858e.jpg"
  },
  {
   "id": 2018,
   "slug": "ollaraya-celebra-42-anos-como-destino-turistico-y-cuna-de-artesanos",
-  "titular": "Ollaraya celebra 42 años como destino turístico y cuna de artesanos",
-  "bajada": "El distrito de la provincia de Yunguyo conmemora su creación política con saludos de autoridades y vecinos.",
-  "antetitulo": "42 AÑOS DE CREACIÓN POLÍTICA",
+  "titular": "Ollaraya cumple 42 años como cuna de artesanos",
+  "bajada": "El distrito de la provincia de Yunguyo recibe saludos de autoridades, población y residentes por su aniversario de creación política.",
+  "antetitulo": "DISTRITO DE YUNGUYO CONMEMORA SU CREACIÓN POLÍTICA",
   "lugar": "Ollaraya",
   "cuerpo": [
    "El distrito de Ollaraya, en la provincia de Yunguyo, conmemora este 7 de diciembre sus 42 años de creación política. La fecha reúne a autoridades, población y residentes en torno a una de las jurisdicciones más jóvenes de la zona.",
-   "Conocida como “Destino Turístico, Cuna de Artesanos y Emprendedores”, Ollaraya reafirma su identidad como una tierra trabajadora. La celebración incluye el reconocimiento a sus artesanos y emprendedores, pilares de la economía local.",
-   "La familia de Radio Asunción Yunguyo, encabezada por su gerente Toño Ricardo Gauna, extendió un cordial y fraterno saludo a las autoridades y población del distrito, reafirmando su compromiso de seguir llevando información, cultura y alegría a cada rincón de la provincia de Yunguyo."
+   "Ollaraya se presenta como “Destino Turístico, Cuna de Artesanos y Emprendedores”, un lema que resume la identidad de un distrito descrito como una tierra trabajadora. Esa vocación se refleja en su gente, que combina el oficio artesanal con el espíritu emprendedor.",
+   "## SALUDOS POR LA FECHA",
+   "En el marco del aniversario, la familia de Radio Asunción Yunguyo, encabezada por su gerente Toño Ricardo Gauna, extendió un cordial y fraterno saludo a las autoridades, la población y los residentes del distrito. El mensaje destacó con admiración el carácter trabajador de Ollaraya.",
+   "En su saludo, la emisora reafirmó además su compromiso de seguir llevando información, cultura y alegría a cada rincón de la provincia de Yunguyo.",
+   "La conmemoración de los 42 años de creación política es una oportunidad para que vecinos y autoridades reconozcan el camino recorrido por el distrito y a quienes sostienen su actividad local, en especial a sus artesanos y emprendedores."
   ],
   "datos": [
    "42 años de creación política",
@@ -1011,7 +1031,7 @@
   "fecha": "2026-12-07T13:04:56",
   "imagen": "img/noticias/n2018-d1d83466.jpg",
   "foco": "50% 38%",
-  "pie": "Ollaraya celebra 42 años como destino turístico y cuna de artesanos",
+  "pie": "Ollaraya cumple 42 años como cuna de artesanos",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1020,7 +1040,7 @@
   "edicion": 16,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2018-9de3a96d.jpg"
+  "imagen_compartir": "img/compartir/n2018-849c13fc.jpg"
  },
  {
   "id": 1923,
@@ -1030,10 +1050,9 @@
   "antetitulo": "CERRO HUAYNARROQUE, ESCENARIO DEL CERTAMEN UNIVERSITARIO",
   "lugar": "Juliaca",
   "cuerpo": [
-   "La Universidad Nacional de Juliaca (UNAJ) realizó el viernes 4 de diciembre el IX Concurso de Sikuris interescuelas profesionales en la explanada del cerro Huaynarroque. Participaron las diez escuelas profesionales de la universidad.",
-   "La actividad se enmarcó en las celebraciones por el centenario de la provincia de San Román y fue organizada con la Dirección de Bienestar Universitario. Busca fortalecer la identidad cultural, promover la integración estudiantil y revalorar las expresiones musicales tradicionales. El certamen se realiza de forma consecutiva desde hace nueve años.",
-   "La rectora Vilma Sarmientos destacó que la música y las danzas tradicionales son fundamentales para preservar las raíces y fortalecer la integración de las culturas quechua y aimara. Explicó que el cerro fue elegido por su significado para la identidad de Juliaca. Los primeros lugares recibirán premios y trofeos, que definirá un jurado calificador.",
-   "El regidor Juan Benique Quispe, en representación de la Municipalidad Provincial de San Román, entregó la Resolución de Alcaldía N.° 395-2026-MPSR-J/A, con la que el municipio felicitó a las autoridades universitarias y a las escuelas participantes."
+   "La Universidad Nacional de Juliaca (UNAJ) realizó el viernes 4 de diciembre el IX Concurso de Sikuris interescuelas profesionales en la explanada del cerro Huaynarroque. Participaron las diez escuelas profesionales de la universidad, en el marco del centenario de la provincia de San Román.",
+   "El certamen fue organizado con la Dirección de Bienestar Universitario. Busca fortalecer la identidad cultural, promover la integración estudiantil y revalorar las expresiones musicales tradicionales. Se realiza de forma consecutiva desde hace nueve años.",
+   "La rectora Vilma Sarmientos explicó que el cerro fue elegido por su significado para la identidad de Juliaca. Los primeros lugares recibirán premios y trofeos, que definirá un jurado calificador. El regidor Juan Benique Quispe entregó la Resolución de Alcaldía N.° 395-2026-MPSR-J/A, con la que la Municipalidad Provincial de San Román felicitó a las escuelas participantes."
   ],
   "datos": [
    "IX Concurso de Sikuris UNAJ el 4 de diciembre en el cerro Huaynarroque, con diez escuelas profesionales",
@@ -1053,7 +1072,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1923-d474f998.jpg"
  },
@@ -1087,7 +1106,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -1121,25 +1140,28 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 5,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": "img/compartir/n2016-b8933a7a.jpg"
  },
  {
   "id": 2014,
   "slug": "capturan-a-presunto-miembro-de-banda-criminal",
-  "titular": "Capturan a presunto miembro de banda criminal",
-  "bajada": "Kevin Hans Ramírez, alias “Kevin”, habría conducido uno de los vehículos usados en el ataque contra el agente que resguardaba la empresa El Rápido.",
-  "antetitulo": "ATAQUE A AGENTE QUE RESGUARDABA EMPRESA DE TRANSPORTES",
-  "lugar": "",
+  "titular": "Capturan a presunto asesino de suboficial en San Martín de Porres",
+  "bajada": "Kevin Hans Ramírez Ascencios, de 25 años, fue detenido en menos de 17 horas. Es señalado como integrante de la banda “Los Desalmados de Chuquitanta”.",
+  "antetitulo": "ATAQUE A SUBOFICIAL QUE RESGUARDABA EMPRESA DE TRANSPORTES",
+  "lugar": "San Martín de Porres",
   "cuerpo": [
-   "La Policía capturó a Kevin Hans Ramírez, alias “Kevin”, señalado como presunto integrante de la banda “Los Desalmados de Chuquitanta”.",
-   "Según las investigaciones, habría conducido uno de los vehículos usados por los delincuentes en el ataque contra el agente que resguardaba la empresa de transportes El Rápido."
+   "La División de Investigación de Homicidios de la Dirincri capturó a Kevin Hans Ramírez Ascencios, de 25 años, alias “Kevin”. Es señalado como integrante de la banda “Los Desalmados de Chuquitanta” y presunto implicado en la muerte del suboficial de segunda PNP Milser Aguilar Ruiz.",
+   "La captura se concretó en menos de 17 horas después del crimen. Según las investigaciones, el detenido habría conducido uno de los vehículos usados por los delincuentes en el ataque contra el agente, que resguardaba la empresa de transportes El Rápido.",
+   "Los agentes revisaron cámaras de videovigilancia y hallaron la camioneta del atraco en una empresa de alquiler de vehículos en Los Olivos. El detenido enfrenta cargos por robo agravado en grado de tentativa y homicidio calificado. La Policía continúa las diligencias para identificar a los demás implicados."
   ],
   "datos": [
-   "Kevin Hans Ramírez, alias “Kevin”",
+   "Kevin Hans Ramírez Ascencios, 25 años, alias “Kevin”",
    "Banda “Los Desalmados de Chuquitanta”",
-   "Empresa de transportes El Rápido"
+   "Víctima: S2 PNP Milser Aguilar Ruiz",
+   "Camioneta hallada en empresa de alquiler en Los Olivos",
+   "Cargos: robo agravado en grado de tentativa y homicidio calificado"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -1147,16 +1169,16 @@
   "fecha": "2026-12-07T13:00:00",
   "imagen": "img/noticias/n2014-4d797425.jpg",
   "foco": "52% 44%",
-  "pie": "Capturan a presunto miembro de banda criminal",
+  "pie": "Capturan a presunto asesino de suboficial en San Martín de Porres",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 6,
+  "impacto": 7,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2014-5663b329.jpg"
+  "imagen_compartir": "img/compartir/n2014-67271826.jpg"
  },
  {
   "id": 2013,
@@ -1196,22 +1218,20 @@
  {
   "id": 2012,
   "slug": "melanie-martinez-respalda-a-su-hija-camila-y-marca-distancia-con-karla-tarazona",
-  "titular": "Melanie Martínez respalda a su hija Camila y marca distancia con Karla Tarazona",
-  "bajada": "La cantante aseguró que la joven modelo prefiere concentrarse en su carrera antes que responder a los comentarios de la pareja de su padre, Christian Domínguez.",
-  "antetitulo": "MELANIE MARTÍNEZ DEFIENDE A SU HIJA CAMILA",
+  "titular": "Melanie Martínez: su hija Camila no responde a Karla Tarazona",
+  "bajada": "La cantante afirmó que la joven modelo prioriza su carrera y no quiere involucrarse en polémicas de la farándula.",
+  "antetitulo": "LA CANTANTE RESPALDA A LA JOVEN MODELO",
   "lugar": "",
   "cuerpo": [
-   "La cantante Melanie Martínez respaldó la decisión de su hija Camila Domínguez de mantenerse al margen de la polémica con Karla Tarazona, actual pareja de su padre, Christian Domínguez. Según explicó, la joven modelo tiene otras prioridades y prefiere concentrarse en sus proyectos personales antes que involucrarse en controversias de la farándula.",
-   "“No le interesa, no le suma. A veces uno tiene que aprender con golpes. Ahora ella está aprendiendo. Ya sabe qué quiere, qué no quiere y qué camino seguir. Me encanta que le dé prioridad a su carrera y a sus sueños”, manifestó la artista.",
-   "Martínez destacó que Camila está enfocada en construir su futuro y aprovechar las oportunidades que ha conseguido en el modelaje. La joven obtuvo la corona del Miss Teen Supreme International 2026, certamen internacional realizado en Bogotá, Colombia, logro que fue celebrado por su madre.",
-   "Consultada por las recientes declaraciones de Tarazona, quien aseguró que protege a su familia y dejó entrever que la cantante podría usar su nombre para generar ingresos, Martínez respondió con ironía. “Muchas gracias. Yo últimamente estoy hambrienta, pero mi estómago es chiquito así que no como mucho. Se agradece, qué buena gente”, comentó.",
-   "La cantante también dejó en claro que está dispuesta a defender a Camila frente a cualquier comentario que considere perjudicial para ella, aunque insistió en que su hija no necesita involucrarse en los enfrentamientos televisivos. “Yo sí sé responder, mi hija no necesita meterse en esos líos, pues está en otro level, disculpen, es una reina. Y hay niveles”, enfatizó.",
-   "Finalmente, Melanie cuestionó que Karla Tarazona se haya sentido aludida por una canción que estrenó recientemente y sostuvo que su música puede ser interpretada por distintas personas, sin que necesariamente esté dirigida a alguien en particular."
+   "La cantante Melanie Martínez respaldó la decisión de su hija Camila Domínguez de mantenerse al margen de la polémica con Karla Tarazona, pareja de su padre, Christian Domínguez. Según explicó, la joven modelo prefiere concentrarse en sus proyectos personales.",
+   "“No le interesa, no le suma. A veces uno tiene que aprender con golpes. Ahora ella está aprendiendo. Ya sabe qué quiere, qué no quiere y qué camino seguir”, manifestó la artista.",
+   "Martínez recordó que Camila obtuvo la corona del Miss Teen Supreme International 2026, certamen realizado en Bogotá, Colombia. Consultada por las declaraciones de Tarazona, quien dejó entrever que la cantante podría usar su nombre para generar ingresos, respondió con ironía: “Yo últimamente estoy hambrienta, pero mi estómago es chiquito así que no como mucho”.",
+   "La cantante añadió que está dispuesta a defender a su hija, aunque insistió en que no necesita meterse en esos enfrentamientos."
   ],
   "datos": [
    "Camila Domínguez obtuvo la corona del Miss Teen Supreme International 2026 en Bogotá, Colombia",
-   "Melanie Martínez afirmó que su hija prefiere priorizar su carrera y sus sueños antes que la polémica",
-   "La cantante respondió con ironía a las declaraciones de Karla Tarazona sobre el uso de su nombre"
+   "Melanie Martínez afirmó que su hija prioriza su carrera y sus sueños",
+   "La cantante respondió con ironía a las declaraciones de Karla Tarazona"
   ],
   "tema": "Cultura",
   "seccion": "cultura",
@@ -1219,7 +1239,7 @@
   "fecha": "2026-12-07T12:54:20",
   "imagen": "img/noticias/n2012-e152c099.jpg",
   "foco": "53% 39%",
-  "pie": "Melanie Martínez respalda a su hija Camila y marca distancia con Karla Tarazona",
+  "pie": "Melanie Martínez: su hija Camila no responde a Karla Tarazona",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1228,7 +1248,7 @@
   "edicion": null,
   "impacto": 1,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2012-849aee2d.jpg"
+  "imagen_compartir": "img/compartir/n2012-65ddb74a.jpg"
  },
  {
   "id": 1993,
@@ -1266,7 +1286,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1993-7e096405.jpg"
  },
@@ -1375,7 +1395,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n2008-a38a0ea8.jpg"
  },
@@ -1411,26 +1431,31 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n2007-d0feff96.jpg"
  },
  {
   "id": 2003,
   "slug": "senamhi-reporta-deficit-de-lluvias-de-hasta-100-en-el-sur-de-puno",
-  "titular": "Senamhi reporta déficit de lluvias de hasta 100 % en el sur de Puno",
-  "bajada": "El Collao, Chucuito y Yunguyo registraron menos precipitaciones de lo normal en noviembre, mientras otras zonas superaron sus niveles habituales.",
-  "antetitulo": "ANOMALÍAS CLIMÁTICAS EN LA REGIÓN",
+  "titular": "Sur de Puno registra déficit de lluvias de hasta 100 %",
+  "bajada": "El Collao, Chucuito y Yunguyo recibieron menos precipitaciones de lo normal en noviembre, mientras que otras zonas superaron sus niveles habituales.",
+  "antetitulo": "ANOMALÍAS CLIMÁTICAS DURANTE NOVIEMBRE EN LA REGIÓN",
   "lugar": "Puno",
   "cuerpo": [
-   "El Servicio Nacional de Meteorología e Hidrología (Senamhi) reportó un déficit de lluvias de hasta 100 % en las provincias de El Collao, Chucuito y Yunguyo durante noviembre, mientras que gran parte de la región Puno superó sus niveles normales de precipitaciones.",
-   "Según el reporte, el comportamiento de las lluvias fue desigual en el altiplano: el sur concentró la escasez, con registros muy por debajo de lo habitual, mientras que otras zonas acumularon precipitaciones por encima de sus promedios históricos.",
-   "El déficit en El Collao, Chucuito y Yunguyo afecta principalmente a las actividades agrícolas y ganaderas que dependen de las lluvias en esas provincias."
+   "El Servicio Nacional de Meteorología e Hidrología (Senamhi) reportó un déficit de lluvias de hasta 100 % en las provincias de El Collao, Chucuito y Yunguyo durante noviembre. En contraste, gran parte de la región Puno superó sus niveles normales de precipitaciones.",
+   "Según el reporte, las lluvias se comportaron de forma desigual en el altiplano. El sur concentró la escasez, con registros muy por debajo de lo habitual, mientras que otras zonas acumularon precipitaciones por encima de sus promedios históricos.",
+   "## EL SUR, EL MÁS AFECTADO",
+   "En El Collao, Chucuito y Yunguyo, la falta de lluvias se acerca en algunos casos a la ausencia total de precipitaciones frente a lo esperado para el mes. El déficit alcanza hasta el 100 %, la cifra más alta señalada en el informe.",
+   "Esta situación afecta principalmente a las actividades agrícolas y ganaderas, que dependen de las lluvias en esas provincias.",
+   "## LO QUE SE OBSERVA",
+   "La diferencia entre el sur y el resto de la región muestra que el comportamiento de las precipitaciones no fue homogéneo en noviembre. Mientras unas zonas recibieron más agua de lo normal, otras quedaron con registros muy bajos."
   ],
   "datos": [
    "Déficit de lluvias de hasta 100 % en El Collao, Chucuito y Yunguyo",
-   "Noviembre de 2026 como periodo de análisis",
-   "Gran parte de Puno superó sus niveles normales de lluvias"
+   "Periodo de análisis: noviembre",
+   "Gran parte de Puno superó sus niveles normales de lluvias",
+   "El déficit afecta a actividades agrícolas y ganaderas"
   ],
   "tema": "Medio ambiente",
   "seccion": "ambiente",
@@ -1438,7 +1463,7 @@
   "fecha": "2026-12-07T12:25:00",
   "imagen": "img/noticias/n2003-1ad5d230.jpg",
   "foco": "50% 38%",
-  "pie": "Senamhi reporta déficit de lluvias de hasta 100 % en el sur de Puno",
+  "pie": "Sur de Puno registra déficit de lluvias de hasta 100 %",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1447,18 +1472,19 @@
   "edicion": 16,
   "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2003-12c8ce1c.jpg"
+  "imagen_compartir": "img/compartir/n2003-e780f9e0.jpg"
  },
  {
   "id": 2004,
   "slug": "lopez-chau-critica-desunion-politica-y-pide-cambio-desde-el-pueblo",
-  "titular": "López Chau critica desunión política y pide cambio desde el pueblo",
+  "titular": "López Chau critica desunión política y pide cambio",
   "bajada": "En Juliaca, el senador llamó a fortalecer la producción y a atender las necesidades de las regiones del sur del país.",
-  "antetitulo": "EL PARLAMENTARIO EXHORTÓ A LA UNIDAD NACIONAL",
+  "antetitulo": "VISITA DEL SENADOR A LA CAPITAL DE SAN ROMÁN",
   "lugar": "Juliaca",
   "cuerpo": [
    "El senador López Chau cuestionó la desunión política del país y planteó una transformación desde el pueblo durante su visita a Juliaca. En esa ciudad exhortó a promover la unidad nacional.",
-   "El parlamentario también llamó a fortalecer la producción y a atender las necesidades de las regiones del sur del país."
+   "El parlamentario también llamó a fortalecer la producción y a atender las necesidades de las regiones del sur del país.",
+   "Sus declaraciones se dieron en el marco de su paso por Juliaca, donde insistió en que el cambio debe construirse desde la población y no desde la división entre los sectores políticos."
   ],
   "datos": [
    "Visita del senador López Chau a Juliaca",
@@ -1472,7 +1498,7 @@
   "fecha": "2026-12-07T12:25:00",
   "imagen": "img/noticias/n2004-b5df37b4.jpg",
   "foco": "50% 42%",
-  "pie": "López Chau critica desunión política y pide cambio desde el pueblo",
+  "pie": "López Chau critica desunión política y pide cambio",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1481,27 +1507,24 @@
   "edicion": 16,
   "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2004-b57997aa.jpg"
+  "imagen_compartir": "img/compartir/n2004-bd1aab13.jpg"
  },
  {
   "id": 2002,
   "slug": "lima-amanece-nublada-y-alcanzara-los-30-al-mediodia",
-  "titular": "Lima amanece nublada y alcanzará los 30 al mediodía",
+  "titular": "Lima amanece nublada y llegará a 30 al mediodía",
   "bajada": "El Senamhi prevé cielo cubierto y ráfagas de viento en las primeras horas, con alta sensación de bochorno en la zona este.",
   "antetitulo": "PRONÓSTICO DEL SENAMHI PARA LA CAPITAL",
   "lugar": "Lima",
   "cuerpo": [
    "Lima inició este lunes 7 de diciembre con cielo nublado y ráfagas de viento, condiciones que darán paso hacia el mediodía a un clima más cálido y con alta sensación de bochorno, informó el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi).",
-   "En la zona este de la capital, que incluye distritos como San Juan de Lurigancho, Ate, Santa Anita, La Molina y El Agustino, se prevé una temperatura máxima de 30 y una mínima de 23 . El cielo permanecerá nublado durante las primeras horas de la mañana y luego se tornará cálido.",
-   "Para Lima Oeste y el Callao, el Senamhi indicó que la temperatura máxima será de 28 y la mínima de 25 . El cielo estará cubierto por la mañana, con intervalos de nubosidad parcial durante la tarde y volverá a nublarse al atardecer, con posibilidad de llovizna ligera.",
-   "El clima en Lima está determinado por su cercanía al mar y la altitud hacia el este, lo que da lugar a un estado del tiempo árido y templado, con escasa humedad a lo largo del año. Este tipo de clima abarca cerca del 50% del territorio departamental.",
-   "La ubicación tropical de la ciudad, prácticamente a nivel del mar, y la influencia de la Cordillera de los Andes y de la corriente de Humboldt explican sus condiciones climáticas. Las lluvias son muy escasas y se concentran entre julio y septiembre."
+   "En la zona este de la capital, que incluye San Juan de Lurigancho, Ate, Santa Anita, La Molina y El Agustino, se prevé una máxima de 30 y una mínima de 23 . El cielo seguirá nublado en las primeras horas y luego se tornará cálido.",
+   "Para Lima Oeste y el Callao, el Senamhi indicó una máxima de 28 y una mínima de 25 . El cielo estará cubierto por la mañana, con nubosidad parcial en la tarde, y volverá a nublarse al atardecer, con posibilidad de llovizna ligera."
   ],
   "datos": [
    "Temperatura máxima de 30 y mínima de 23 en Lima este",
    "Temperatura máxima de 28 y mínima de 25 en Lima Oeste y Callao",
-   "Posibilidad de llovizna ligera al atardecer en Lima Oeste y Callao",
-   "El clima árido y templado abarca cerca del 50% del territorio de Lima"
+   "Posibilidad de llovizna ligera al atardecer en Lima Oeste y Callao"
   ],
   "tema": "Medio ambiente",
   "seccion": "ambiente",
@@ -1509,16 +1532,16 @@
   "fecha": "2026-12-07T12:23:00",
   "imagen": "img/noticias/n2002-fb3707d3.jpg",
   "foco": "50% 38%",
-  "pie": "Lima amanece nublada y alcanzará los 30 al mediodía",
+  "pie": "Lima amanece nublada y llegará a 30 al mediodía",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n2002-824b2841.jpg"
+  "imagen_compartir": "img/compartir/n2002-6f7c8d6e.jpg"
  },
  {
   "id": 1969,
@@ -1608,11 +1631,8 @@
   "lugar": "Ilave",
   "cuerpo": [
    "Vecinos del jirón Nicolás de Piérola, en Ilave, rechazaron la inauguración de la obra de pavimentación de esa vía. Consideran que los trabajos están inconclusos y que presentan presuntas deficiencias técnicas.",
-   "La entrega de la obra no contó con el respaldo de los residentes. Ellos cuestionan las condiciones en que se pretende dar por concluida la pavimentación y sostienen que la vía no está en el estado que corresponde a una obra terminada.",
-   "El reclamo se centra en dos puntos: los trabajos pendientes y las presuntas fallas técnicas que, según los vecinos, se observan en la pavimentación. Hasta ahora, los residentes no aceptan que la obra se dé por entregada en esas condiciones.",
-   "## LO QUE EXIGEN",
-   "Los vecinos piden que se complete lo que falta y que se corrijan las deficiencias técnicas antes de aceptar la entrega formal de la obra. Su posición es que la inauguración solo debe realizarse cuando la pavimentación esté terminada y en condiciones adecuadas.",
-   "La fuente no precisa qué autoridad o entidad ejecutó la obra ni si se ha fijado una nueva fecha para la entrega. Tampoco detalla cuáles son las fallas técnicas que denuncian los residentes."
+   "La entrega de la obra no contó con el respaldo de los residentes. Ellos cuestionan las condiciones en que se pretende dar por concluida la pavimentación.",
+   "Los vecinos exigen que se complete lo pendiente y que se corrijan las fallas técnicas antes de aceptar la entrega de la obra. Hasta ahora no aceptan que se dé por entregada en esas condiciones."
   ],
   "datos": [
    "Jirón Nicolás de Piérola, Ilave",
@@ -1640,19 +1660,20 @@
  {
   "id": 1998,
   "slug": "policia-interviene-en-san-miguel-un-vehiculo-con-requisitoria-de-lima",
-  "titular": "Policía interviene en San Miguel un vehículo con requisitoria de Lima",
-  "bajada": "El automóvil Geely era solicitado por el Décimo Juzgado Civil Comercial de Lima durante un control en San Román.",
-  "antetitulo": "CONTROL POLICIAL EN SAN MIGUEL",
-  "lugar": "San Román",
+  "titular": "Policía intercepta en San Miguel un auto con requisitoria",
+  "bajada": "El vehículo Geely tenía una orden judicial vigente solicitada por el Décimo Juzgado Civil Comercial de Lima.",
+  "antetitulo": "CONTROL POLICIAL EN SAN MIGUEL, SAN ROMÁN",
+  "lugar": "San Miguel",
   "cuerpo": [
-   "Un automóvil de la marca Geely fue intervenido por la Policía en el distrito de San Miguel, provincia de San Román, durante un control policial. El vehículo tenía una requisitoria judicial vigente solicitada por el Décimo Juzgado Civil Comercial de Lima.",
-   "La intervención se realizó en el marco de las labores de control que ejecuta la Policía Nacional en la zona. El automóvil quedó a disposición de las autoridades competentes para las diligencias correspondientes.",
-   "La requisitoria había sido emitida por el Décimo Juzgado Civil Comercial de Lima, instancia que solicitaba la ubicación del vehículo."
+   "Un automóvil de la marca Geely fue intervenido por la Policía Nacional durante un control en el distrito de San Miguel, provincia de San Román. El vehículo tenía una requisitoria judicial vigente solicitada por el Décimo Juzgado Civil Comercial de Lima.",
+   "La intervención se realizó en el marco de las labores de control que ejecuta la Policía en la zona. La orden había sido emitida por esa instancia judicial, que pedía la ubicación del vehículo.",
+   "Tras la intervención, el automóvil quedó a disposición de las autoridades competentes, que realizarán las diligencias correspondientes."
   ],
   "datos": [
    "Automóvil de marca Geely",
    "Requisitoria solicitada por el Décimo Juzgado Civil Comercial de Lima",
-   "Intervención en el distrito de San Miguel, provincia de San Román"
+   "Intervención en el distrito de San Miguel, provincia de San Román",
+   "Vehículo a disposición de las autoridades competentes"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -1660,32 +1681,33 @@
   "fecha": "2026-12-07T11:57:00",
   "imagen": "img/noticias/n1998-19203b3a.jpg",
   "foco": "30% 16%",
-  "pie": "Policía interviene en San Miguel un vehículo con requisitoria de Lima",
+  "pie": "Policía intercepta en San Miguel un auto con requisitoria",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 5,
+  "impacto": 6,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1998-e04a5ad5.jpg"
+  "imagen_compartir": "img/compartir/n1998-ef2dc18e.jpg"
  },
  {
   "id": 1997,
   "slug": "hospital-san-jose-de-chincha-evalua-plan-de-contingencia-por-dengue",
-  "titular": "Hospital San José de Chincha evalúa plan de contingencia por dengue",
-  "bajada": "El establecimiento prevé reactivar la Unidad de Vigilancia Clínica para atender a los pacientes diagnosticados con la enfermedad.",
-  "antetitulo": "PREVENCIÓN EN CHINCHA",
+  "titular": "Hospital de Chincha prepara plan contra el dengue",
+  "bajada": "El establecimiento prevé reactivar la Unidad de Vigilancia Clínica para atender solo a pacientes diagnosticados con la enfermedad.",
+  "antetitulo": "PREVENCIÓN ANTE UN POSIBLE AUMENTO DE CASOS EN LA PROVINCIA",
   "lugar": "Chincha",
   "cuerpo": [
    "El Hospital San José de Chincha evalúa un Plan de Contingencia ante un eventual incremento de casos de dengue en la provincia. La medida busca fortalecer la capacidad de respuesta del establecimiento de salud.",
-   "Entre las acciones previstas figura la reactivación de la Unidad de Vigilancia Clínica, un espacio destinado exclusivamente a la atención de pacientes diagnosticados con esta enfermedad.",
-   "La iniciativa forma parte de las medidas preventivas para proteger la salud de la población."
+   "Entre las acciones previstas figura la reactivación de la Unidad de Vigilancia Clínica, un espacio destinado exclusivamente a la atención de pacientes diagnosticados con esta enfermedad. De esta manera, quienes tengan el diagnóstico confirmado recibirían atención en un área propia.",
+   "La iniciativa forma parte de las medidas preventivas para proteger la salud de la población de Chincha frente a un posible aumento de contagios."
   ],
   "datos": [
    "El Hospital San José de Chincha evalúa un Plan de Contingencia por dengue",
-   "Se prevé reactivar la Unidad de Vigilancia Clínica"
+   "Se prevé reactivar la Unidad de Vigilancia Clínica",
+   "La unidad atendería exclusivamente a pacientes diagnosticados con dengue"
   ],
   "tema": "Salud",
   "seccion": "salud",
@@ -1693,7 +1715,7 @@
   "fecha": "2026-12-07T11:52:00",
   "imagen": "img/noticias/n1997-c94f9320.jpg",
   "foco": "60% 49%",
-  "pie": "Hospital San José de Chincha evalúa plan de contingencia por dengue",
+  "pie": "Hospital de Chincha prepara plan contra el dengue",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1702,25 +1724,25 @@
   "edicion": null,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1997-be304de2.jpg"
+  "imagen_compartir": "img/compartir/n1997-2f05ed9e.jpg"
  },
  {
   "id": 1996,
   "slug": "juliaca-vecinos-cierran-calles-por-acumulacion-de-agua-de-lluvia",
-  "titular": "Juliaca: vecinos cierran calles por acumulación de agua de lluvia",
-  "bajada": "Protestan en Miguel Bastidas y Ramón Castilla por obras inconclusas y vehículos atrapados.",
-  "antetitulo": "VECINOS EXIGEN SOLUCIONES POR INUNDACIONES",
+  "titular": "Vecinos de Juliaca bloquean calles por aniego de lluvia",
+  "bajada": "La protesta se realiza en la intersección de los jirones Miguel Bastidas y Ramón Castilla, donde hay vehículos atrapados.",
+  "antetitulo": "PROTESTA POR OBRAS INCONCLUSAS Y FALTA DE SOLUCIONES",
   "lugar": "Juliaca",
   "cuerpo": [
-   "Vecinos de Juliaca cerraron el tránsito en la intersección de los jirones Miguel Bastidas y Ramón Castilla debido a la acumulación de agua de lluvia en la zona.",
-   "Los manifestantes denunciaron que las obras inconclusas agravan la situación y que se han reportado vehículos atrapados por el aniego. Exigieron a las autoridades soluciones inmediatas ante las inundaciones recurrentes.",
-   "Hasta el momento, no se ha informado sobre la presencia de autoridades o el restablecimiento del tránsito en la zona."
+   "Vecinos de Juliaca cerraron el tránsito en la intersección de los jirones Miguel Bastidas y Ramón Castilla por la acumulación de agua de lluvia en la zona. La medida de protesta busca llamar la atención de las autoridades.",
+   "Los manifestantes denunciaron que las obras inconclusas agravan la situación y que hay vehículos atrapados por el aniego. Además, reclaman la falta de soluciones ante las inundaciones, que describen como recurrentes.",
+   "Los vecinos exigieron a las autoridades respuestas inmediatas para evitar que el problema se repita cada vez que llueve. Hasta el momento no se ha informado de la presencia de autoridades en el lugar ni del restablecimiento del tránsito."
   ],
   "datos": [
-   "Cierre de tránsito en jirones Miguel Bastidas y Ramón Castilla",
+   "Cierre de tránsito en la intersección de los jirones Miguel Bastidas y Ramón Castilla",
    "Acumulación de agua de lluvia",
    "Denuncia de obras inconclusas",
-   "Vehículos atrapados"
+   "Vehículos atrapados por el aniego"
   ],
   "tema": "Sociedad",
   "seccion": "sociedad",
@@ -1728,7 +1750,7 @@
   "fecha": "2026-12-07T11:49:00",
   "imagen": "img/noticias/n1996-8845ff36.jpg",
   "foco": "50% 38%",
-  "pie": "Juliaca: vecinos cierran calles por acumulación de agua de lluvia",
+  "pie": "Vecinos de Juliaca bloquean calles por aniego de lluvia",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1737,7 +1759,7 @@
   "edicion": 16,
   "impacto": 7,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1996-5e721693.jpg"
+  "imagen_compartir": "img/compartir/n1996-deed0795.jpg"
  },
  {
   "id": 1945,
@@ -1776,21 +1798,28 @@
  {
   "id": 1995,
   "slug": "bus-del-sit-choca-contra-vivienda-en-puente-grau-y-deja-siete-heridos",
-  "titular": "Bus del SIT choca contra vivienda en Puente Grau y deja siete heridos",
-  "bajada": "Bomberos rescataron a los atrapados entre los fierros y los trasladaron al hospital Honorio Delgado; se investigan las causas.",
+  "titular": "Bus sin SOAT choca contra vivienda en Puente Grau y deja siete heridos",
+  "bajada": "La Municipalidad de Arequipa denunciará la prestación informal del servicio; bomberos rescataron a los atrapados y los llevaron al hospital Honorio Delgado.",
   "antetitulo": "PASAJEROS DENUNCIAN EXCESO DE VELOCIDAD",
   "lugar": "Arequipa",
   "cuerpo": [
-   "Al menos siete personas resultaron heridas tras el choque de un bus del Sistema Integrado de Transporte (SIT), con placa A8E-755, contra una vivienda en la primera cuadra de Puente Grau, en el Cercado de Arequipa.",
-   "Los pasajeros denunciaron que la unidad circulaba con exceso de velocidad por un “correteo”, mientras que el conductor alegó una falla mecánica. Las causas del accidente aún se esclarecen.",
-   "Bomberos de las compañías 77 y 140 liberaron a los atrapados entre los fierros y los trasladaron al hospital Honorio Delgado. Entre los heridos figura una universitaria que quedó sin movilidad en el cuello."
+   "Al menos siete personas resultaron heridas tras el choque de un bus, con placa A8E-755, contra una vivienda en la primera cuadra de Puente Grau, en el Cercado de Arequipa. La unidad fue identificada como del Sistema Integrado de Transporte (SIT).",
+   "Los pasajeros denunciaron que la unidad circulaba con exceso de velocidad por un “correteo”. Señalaron que el conductor habría estado compitiendo con otra unidad por recoger usuarios. El chofer, que quedó atrapado entre los fierros, atribuyó el choque a una falla mecánica. Las causas del accidente aún se esclarecen.",
+   "Bomberos de las compañías 77 y 140 liberaron a los atrapados y los trasladaron al hospital Honorio Delgado Espinoza. Entre los heridos figura una universitaria que quedó sin movilidad en el cuello.",
+   "Según la Gerencia de Transporte y Movilidad Sostenible, la unidad fue fabricada en 1990 y tenía 36 años de antigüedad. No contaba con SOAT, solo con cobertura de AFOCAT, y figuraba a nombre de Haron Baltazar Coropuna, quien también resultó herido.",
+   "La municipalidad anunció que presentará una denuncia penal por la prestación informal del servicio. También dispuso el retiro del vehículo y anunció que continuará los operativos contra el transporte informal."
   ],
   "datos": [
    "Siete heridos",
    "Bus del SIT con placa A8E-755",
    "Primera cuadra de Puente Grau, Cercado de Arequipa",
    "Compañías de bomberos 77 y 140",
-   "Hospital Honorio Delgado"
+   "Hospital Honorio Delgado",
+   "La unidad tenía 36 años de antigüedad (fabricada en 1990) y no contaba con SOAT, solo con cobertura de AFOCAT",
+   "Figuraba a nombre de Haron Baltazar Coropuna, quien también resultó herido",
+   "Pasajeros señalaron que el conductor competía por recoger usuarios con otra unidad; el chofer quedó atrapado y fue rescatado",
+   "La municipalidad presentará denuncia penal por prestación informal del servicio, dispuso el retiro del vehículo y continuará los operativos",
+   "Nombre completo del hospital: Honorio Delgado Espinoza"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -1798,28 +1827,31 @@
   "fecha": "2026-12-07T11:40:00",
   "imagen": null,
   "foco": null,
-  "pie": "Bus del SIT choca contra vivienda en Puente Grau y deja siete heridos",
+  "pie": "Bus sin SOAT choca contra vivienda en Puente Grau y deja siete heridos",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 5,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": null
  },
  {
   "id": 1994,
   "slug": "gasolina-regular-se-vende-desde-s-16-40-el-galon-en-arequipa",
-  "titular": "Gasolina regular se vende desde S/ 16,40 el galón en Arequipa",
-  "bajada": "El GLP automotor se ofrece desde S/ 8,55 y el balón de 10 kilos cuesta entre S/ 53 y S/ 59, según el reporte de este lunes 7 de diciembre.",
-  "antetitulo": "PRECIOS EN ESTABLECIMIENTOS DE AREQUIPA",
+  "titular": "Gasolina regular se vende desde S/ 16,40 en Arequipa",
+  "bajada": "El GLP automotor se ofrece desde S/ 8,55 y el balón de gas de 10 kilos cuesta entre S/ 53 y S/ 59, según el reporte del lunes 7 de diciembre.",
+  "antetitulo": "PRECIOS DE COMBUSTIBLES EN LOS GRIFOS DE AREQUIPA",
   "lugar": "Arequipa",
   "cuerpo": [
-   "La gasolina regular se vende desde S/ 16,40 por galón en Arequipa este lunes 7 de diciembre, mientras que la Premium se ofrece desde S/ 18,28, en una jornada con precios distintos entre los establecimientos de la ciudad.",
+   "La gasolina regular se vende desde S/ 16,40 por galón en Arequipa, mientras que la Premium se ofrece desde S/ 18,28. Los precios corresponden al reporte del lunes 7 de diciembre y muestran diferencias entre los establecimientos de la ciudad.",
    "El GLP automotor, en tanto, se ofrece desde S/ 8,55. El balón de gas de 10 kilos registra precios de S/ 53 a S/ 59, según la marca.",
-   "Los precios corresponden a establecimientos específicos y requieren verificación en la plataforma Facilito de OSINERGMIN, debido a las diferencias encontradas en otros registros."
+   "## PRECIOS REFERENCIALES",
+   "Las cifras corresponden a establecimientos específicos y no reflejan un precio único para toda la ciudad. Por ello, requieren verificación en la plataforma Facilito del Organismo Supervisor de la Inversión en Energía y Minería (Osinergmin), debido a las diferencias encontradas en otros registros.",
+   "Los montos indicados son los valores desde los cuales se ofrecen los productos. Según el reporte, el costo final para el consumidor puede variar de un grifo o punto de venta a otro.",
+   "Quienes necesiten comprar combustible o gas pueden consultar Facilito para comparar los precios vigentes antes de abastecerse."
   ],
   "datos": [
    "Gasolina regular desde S/ 16,40 por galón",
@@ -1833,7 +1865,7 @@
   "fecha": "2026-12-07T11:39:00",
   "imagen": "img/noticias/n1994-eb15449b.jpg",
   "foco": "50% 38%",
-  "pie": "Gasolina regular se vende desde S/ 16,40 el galón en Arequipa",
+  "pie": "Gasolina regular se vende desde S/ 16,40 en Arequipa",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1842,19 +1874,19 @@
   "edicion": null,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1994-6a1f17c2.jpg"
+  "imagen_compartir": "img/compartir/n1994-2dcc0919.jpg"
  },
  {
   "id": 1992,
   "slug": "pobladores-de-ichu-exigen-proclamar-resultados-electorales",
-  "titular": "Pobladores de Ichu exigen proclamar resultados electorales",
-  "bajada": "Rechazan la nulidad que habrían presentado candidatos perdedores y piden que se respete la voluntad expresada en las urnas.",
-  "antetitulo": "RECHAZAN PEDIDO DE NULIDAD DE CANDIDATOS PERDEDORES",
+  "titular": "Pobladores de Ichu exigen proclamar los resultados",
+  "bajada": "Rechazan la nulidad que habrían presentado candidatos perdedores y piden respeto a la voluntad expresada en las urnas.",
+  "antetitulo": "RECHAZAN PEDIDO DE NULIDAD DE CANDIDATOS DERROTADOS",
   "lugar": "Ichu",
   "cuerpo": [
    "Pobladores del centro poblado de Ichu, en Puno, solicitaron la proclamación de los resultados electorales y rechazaron el pedido de nulidad que habrían presentado candidatos perdedores.",
-   "Los manifestantes exigieron que se respete la voluntad expresada en las urnas. Además, pidieron que las autoridades electorales procedan con la proclamación de los resultados.",
-   "El pedido de nulidad, atribuido a candidatos que no obtuvieron la victoria, aún no ha sido resuelto por las instancias correspondientes, según la versión de los pobladores."
+   "Los manifestantes exigieron que se respete la voluntad expresada en las urnas. Además, pidieron que las autoridades electorales procedan con la proclamación de los resultados, sin que el reclamo de los candidatos que no obtuvieron la victoria frene el proceso.",
+   "El pedido de nulidad, atribuido a esos candidatos, aún no ha sido resuelto por las instancias correspondientes, según la versión de los pobladores. Hasta que ello ocurra, los vecinos mantienen su demanda de que se reconozca el resultado de las urnas."
   ],
   "datos": [
    "Pobladores del centro poblado de Ichu, en Puno, piden la proclamación de resultados electorales",
@@ -1868,7 +1900,7 @@
   "fecha": "2026-12-07T11:30:00",
   "imagen": null,
   "foco": null,
-  "pie": "Pobladores de Ichu exigen proclamar resultados electorales",
+  "pie": "Pobladores de Ichu exigen proclamar los resultados",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -1882,19 +1914,21 @@
  {
   "id": 1991,
   "slug": "perrito-permanece-atrapado-en-el-rio-desde-el-domingo-en-juliaca",
-  "titular": "Perrito permanece atrapado en el río desde el domingo en Juliaca",
-  "bajada": "El animal está en medio del cauce, a la altura del puente San Isidro, frente a una clínica. Ciudadanos piden la intervención de rescatistas y bomberos.",
-  "antetitulo": "PIDE AUXILIO PARA RESCATARLO",
+  "titular": "Perrito sigue atrapado en medio del río en Juliaca",
+  "bajada": "El animal está en el cauce, a la altura del puente San Isidro, frente a una clínica. Piden la intervención de rescatistas y bomberos.",
+  "antetitulo": "CIUDADANOS PIDEN AYUDA URGENTE PARA RESCATAR AL ANIMAL",
   "lugar": "Juliaca",
   "cuerpo": [
-   "Un perrito permanece atrapado desde el domingo 6 de diciembre en medio del río, a la altura del puente San Isidro, frente a una clínica, en Juliaca. Ciudadanos que advirtieron la situación piden ayuda urgente para ponerlo a salvo.",
-   "El llamado es a rescatistas, bomberos, autoridades y a cualquier persona que pueda intervenir en el rescate del animal, que lleva más de un día en el cauce.",
-   "Hasta el momento no se ha informado de una intervención oficial para sacar al perrito del río."
+   "Un perrito permanece atrapado en medio del río, a la altura del puente San Isidro, frente a una clínica, en Juliaca. Ciudadanos que advirtieron la situación piden ayuda urgente para ponerlo a salvo.",
+   "Según el reporte de los vecinos, el animal está en el cauce desde el día anterior a la alerta y no logra salir por sus propios medios. Hasta ahora no se ha informado de una intervención oficial para sacarlo del agua.",
+   "El llamado está dirigido a rescatistas, bomberos, autoridades y a cualquier persona que pueda intervenir en el rescate. Quienes lo hicieron público insisten en que el animalito necesita ayuda para ser rescatado.",
+   "La situación mantiene preocupados a los ciudadanos que pasan por la zona, quienes esperan que alguna institución o voluntarios con experiencia acudan al lugar para sacarlo del río."
   ],
   "datos": [
-   "Atrapado desde el domingo 6 de diciembre",
    "Puente San Isidro, frente a una clínica, en Juliaca",
-   "Más de un día en medio del río"
+   "El perrito está atrapado en medio del río desde el día anterior al reporte",
+   "Piden ayuda a rescatistas, bomberos y autoridades",
+   "No hay intervención oficial informada hasta el momento"
   ],
   "tema": "Sociedad",
   "seccion": "sociedad",
@@ -1902,16 +1936,16 @@
   "fecha": "2026-12-07T11:27:00",
   "imagen": "img/noticias/n1991-9fcc9f6f.jpg",
   "foco": "50% 38%",
-  "pie": "Perrito permanece atrapado en el río desde el domingo en Juliaca",
+  "pie": "Perrito sigue atrapado en medio del río en Juliaca",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 2,
+  "boletin": 16,
+  "edicion": 16,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n1991-20f9d469.jpg"
+  "imagen_compartir": "img/compartir/n1991-18291132.jpg"
  },
  {
   "id": 1990,
@@ -2014,7 +2048,7 @@
   "enlaces": [],
   "boletin": 16,
   "edicion": 16,
-  "impacto": 3,
+  "impacto": 4,
   "fijada": false,
   "imagen_compartir": "img/compartir/n1989-84929b96.jpg"
  },
@@ -2141,10 +2175,10 @@
   "antetitulo": "EQUIPOS MÉDICOS Y TELEMEDICINA PARA LA PROVINCIA DE MELGAR",
   "lugar": "Nuñoa",
   "cuerpo": [
-   "La Dirección Regional de Salud (Diresa) Puno y la empresa Minsur suscribieron un convenio de tres años para fortalecer la atención médica en los distritos de Nuñoa y Antauta, con el acompañamiento de la Red de Salud Melgar. El acuerdo contempla la entrega de equipos médicos, insumos contra la anemia infantil y servicios de telemedicina.",
-   "El director de la Red de Salud Melgar, Addherly Quispe Huayllapuma, informó que la primera entrega consistió en un ecógrafo destinado a mejorar la atención de la población de Nuñoa. El convenio también incluye sillones dentales portátiles, una unidad móvil equipada para telemedicina e insumos para niños y adultos mayores.",
-   "En Antauta, el funcionario señaló que la empresa viene cumpliendo sus compromisos de equipamiento para los establecimientos de salud, incluidos recursos destinados al desarrollo infantil temprano. Sobre los equipos de laboratorio, explicó que “muchas veces no encontramos la causa principal de la anemia, por lo que necesitamos estos equipos para identificarla”. Su incorporación permitirá realizar evaluaciones más precisas y orientar la atención de los menores.",
-   "Quispe Huayllapuma también se refirió a las necesidades pendientes de los establecimientos sanitarios de la provincia de Melgar. “Nos faltan profesionales, como médicos, obstetras y enfermeras, en varios establecimientos de salud”, señaló. Ante esta situación, consideró necesario que las próximas autoridades prioricen la disponibilidad de personal para mejorar la atención de la población."
+   "La Dirección Regional de Salud (Diresa) Puno y la empresa minera Minsur suscribieron un convenio de cooperación por tres años para fortalecer la atención médica en los distritos de Nuñoa y Antauta, provincia de Melgar, con el acompañamiento de la Red de Salud Melgar. El acuerdo contempla la entrega de equipos médicos, insumos contra la anemia infantil y servicios de telemedicina.",
+   "El director de la Red de Salud Melgar, Addherly Quispe Huayllapuma, informó que la primera entrega consistió en un ecógrafo para el establecimiento de salud de Nuñoa. El convenio también incluye sillones dentales portátiles, una unidad móvil equipada para telemedicina e insumos para niños y adultos mayores.",
+   "En Antauta, el funcionario señaló que la empresa viene cumpliendo sus compromisos de equipamiento para los establecimientos de salud, incluidos recursos destinados al desarrollo infantil temprano. También se implementarán equipos de laboratorio para identificar las causas de la anemia y mejorar su diagnóstico y tratamiento, principalmente en niños. Sobre ello, explicó que “muchas veces no encontramos la causa principal de la anemia, por lo que necesitamos estos equipos para identificarla”. Según indicó, el equipamiento también fortalecerá la atención de otros grupos vulnerables, como los adultos mayores.",
+   "Quispe Huayllapuma también se refirió a las necesidades pendientes de los establecimientos sanitarios de la provincia de Melgar. “Nos faltan profesionales, como médicos, obstetras y enfermeras, en varios establecimientos de salud”, señaló. Ante esta situación, pidió a las próximas autoridades priorizar la contratación de profesionales y garantizar la cobertura de personal sanitario. Advirtió que la entrega de equipos debe ir acompañada de recursos humanos suficientes para asegurar una atención oportuna y de calidad."
   ],
   "datos": [
    "Convenio de tres años entre Diresa Puno y Minsur",
@@ -2152,7 +2186,11 @@
    "Incluye sillones dentales portátiles y una unidad móvil de telemedicina",
    "Insumos contra la anemia infantil para niños y adultos mayores",
    "Red de Salud Melgar acompaña el acuerdo",
-   "Faltan médicos, obstetras y enfermeras en establecimientos de la provincia de Melgar"
+   "Faltan médicos, obstetras y enfermeras en establecimientos de la provincia de Melgar",
+   "Minsur es una empresa minera y el convenio es de cooperación",
+   "Los equipos de laboratorio permitirán mejorar el diagnóstico y tratamiento de la anemia, principalmente en niños",
+   "El equipamiento fortalecerá la atención de otros grupos vulnerables, como adultos mayores",
+   "Pedido a las próximas autoridades de priorizar la contratación de personal y advertencia de que los equipos deben ir acompañados de recursos humanos"
   ],
   "tema": "Salud",
   "seccion": "salud",
