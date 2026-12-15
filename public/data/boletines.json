@@ -1,12 +1,12 @@
 [
  {
-  "numero": 17,
-  "fecha": "2026-12-08T07:33:56",
-  "hora": "07:33",
-  "noticias": 44,
+  "numero": 18,
+  "fecha": "2026-12-15T09:54:08",
+  "hora": "09:54",
+  "noticias": 38,
   "paginas": 19,
-  "archivo": "boletines/boletin-17.pdf",
-  "portada": "boletines/boletin-17-portada.jpg",
-  "kb": 2687
+  "archivo": "boletines/boletin-18.pdf",
+  "portada": "boletines/boletin-18-portada.jpg",
+  "kb": 1832
  }
 ]
