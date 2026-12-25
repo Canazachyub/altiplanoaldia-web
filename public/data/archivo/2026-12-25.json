@@ -62,9 +62,9 @@
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 2,
+  "boletin": 19,
+  "edicion": 19,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3442-ceabd381.jpg"
  },
@@ -166,7 +166,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3439-3a4cdda7.jpg"
  },
@@ -247,7 +247,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 6,
+  "impacto": 7,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3294-a77836d1.jpg"
  },
@@ -352,7 +352,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -387,7 +387,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3435-040c68ec.jpg"
  },
@@ -454,9 +454,9 @@
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 2,
+  "boletin": 19,
+  "edicion": 19,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3434-53a0e766.jpg"
  },
@@ -514,13 +514,12 @@
  {
   "id": 3432,
   "slug": "capitana-de-comas-analiza-el-rendimiento-del-equipo-en-la-primera-fase",
-  "titular": "Capitana de Comas analiza el rendimiento del equipo en la primera fase",
-  "bajada": "La jugadora se refirió también a la particular expresión de su entrenadora durante la competición.",
-  "antetitulo": "FÚTBOL FEMENINO",
+  "titular": "Capitana de Comas evalúa el rendimiento del equipo",
+  "bajada": "La jugadora también comentó la particular expresión de su entrenadora durante la competición.",
+  "antetitulo": "FÚTBOL FEMENINO: BALANCE DE LA PRIMERA FASE",
   "lugar": "",
   "cuerpo": [
-   "La capitana del equipo de Comas analizó el rendimiento del plantel en la primera fase de la competición y se refirió a la particular expresión de su entrenadora.",
-   "La jugadora evaluó el desempeño del equipo en esta etapa del torneo y comentó la reacción de su entrenadora, sin que se detallen más precisiones sobre sus declaraciones."
+   "La capitana del equipo de Comas analizó el rendimiento del plantel en la primera fase de la competición. La jugadora también se refirió a la particular expresión de su entrenadora."
   ],
   "datos": [
    "La capitana de Comas analizó el rendimiento del plantel en la primera fase",
@@ -532,16 +531,16 @@
   "fecha": "2026-12-25T03:59:00",
   "imagen": "img/noticias/n3432-854dbb5a.jpg",
   "foco": "62% 70%",
-  "pie": "Capitana de Comas analiza el rendimiento del equipo en la primera fase",
+  "pie": "Capitana de Comas evalúa el rendimiento del equipo",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 2,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3432-7c718e5d.jpg"
+  "imagen_compartir": "img/compartir/n3432-41f719c7.jpg"
  },
  {
   "id": 3431,
@@ -607,7 +606,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -726,12 +725,13 @@
   "id": 3423,
   "slug": "dos-incendios-simultaneos-movilizan-a-bomberos-en-los-olivos",
   "titular": "Dos incendios simultáneos movilizan a bomberos en Los Olivos",
-  "bajada": "Las llamas se registraron en la prolongación Huandoy y la Alameda Villasol; una vivienda quedó gravemente afectada y no hay heridos.",
+  "bajada": "El fuego se registró en la prolongación Huandoy y la Alameda Villasol. Una vivienda quedó gravemente afectada y no hay heridos.",
   "antetitulo": "EMERGENCIA EN LA MADRUGADA DE NAVIDAD",
   "lugar": "Los Olivos",
   "cuerpo": [
-   "Dos incendios simultáneos movilizaron a los bomberos en la madrugada de Navidad en Los Olivos. Una vivienda quedó gravemente afectada en la prolongación Huandoy y la Alameda Villasol.",
-   "No se reportaron heridos. Las autoridades aún no determinan las causas."
+   "Dos incendios se registraron de manera simultánea durante la madrugada de Navidad en el distrito de Los Olivos y movilizaron a varias unidades de bomberos.",
+   "Las emergencias ocurrieron en la prolongación Huandoy y la Alameda Villasol, donde una vivienda quedó gravemente afectada por las llamas. Hasta el momento no se reportaron personas heridas.",
+   "Los bomberos atendieron ambos siniestros en forma paralela y continuaron trabajando para controlar el fuego y evitar que alcanzara otros inmuebles. Las autoridades aún no han determinado las causas de los incendios."
   ],
   "datos": [
    "Dos incendios simultáneos en la madrugada de Navidad",
@@ -753,7 +753,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3423-3d2f3e38.jpg"
  },
@@ -933,7 +933,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 5,
+  "impacto": 6,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3300-14501ca8.jpg"
  },
@@ -1066,7 +1066,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3414-0c01fe30.jpg"
  },
@@ -1133,7 +1133,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3405-a4be6032.jpg"
  },
@@ -1439,8 +1439,8 @@
   "seccion": "sociedad",
   "ambito": "NACIONAL",
   "fecha": "2026-12-24T22:40:00",
-  "imagen": "img/noticias/n3392-db591bdd.jpg",
-  "foco": "50% 38%",
+  "imagen": null,
+  "foco": null,
   "pie": "Sismo de magnitud 3,7 remece Huacho",
   "credito": "",
   "medios": [],
@@ -1450,7 +1450,7 @@
   "edicion": 19,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3392-04b099c2.jpg"
+  "imagen_compartir": null
  },
  {
   "id": 3390,
@@ -1520,7 +1520,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3389-1c149856.jpg"
  },
@@ -1553,7 +1553,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 2,
+  "impacto": 1,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3388-561a0793.jpg"
  },
@@ -1690,7 +1690,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 3,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3385-2b491de5.jpg"
  },
@@ -1775,10 +1775,7 @@
   "cuerpo": [
    "La NFL jugará cinco partidos en la jornada de Navidad, el viernes 25 de diciembre, y cada uno puede pesar en la definición de la postemporada. Los duelos son clave para los equipos que buscan un lugar en los playoffs y sueñan con llegar al Super Bowl LXI.",
    "Los encuentros pondrán a prueba a los contendientes por el título y podrían definir las posiciones en la lucha por la clasificación. La liga ha convertido esta fecha en una cita importante del calendario, con partidos decisivos en un día feriado.",
-   "## LO QUE SE JUEGA",
-   "Con el Super Bowl LXI en el horizonte, cada victoria cuenta para asegurar un cupo en los playoffs y la ventaja de localía. Un tropiezo en esta fecha puede complicar las aspiraciones de los equipos en la recta final de la temporada.",
-   "Los cinco duelos de Navidad serán seguidos de cerca por los aficionados, ya que sus resultados podrían reordenar el panorama de la competencia y mover las posiciones de cara a la postemporada.",
-   "La jornada navideña, además, se perfila como un punto de inflexión: los equipos que ganen llegarán con mayor impulso a las últimas semanas de la campaña, mientras que los que pierdan verán reducido su margen de error en la carrera hacia el Super Bowl LXI."
+   "Con el Super Bowl LXI en el horizonte, cada victoria cuenta para asegurar la clasificación y la ventaja de localía. Los cinco duelos serán seguidos de cerca por los aficionados y sus resultados podrían reordenar las aspiraciones de los equipos."
   ],
   "datos": [
    "Cinco partidos se jugarán el viernes 25 de diciembre",
@@ -1934,7 +1931,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 7,
+  "impacto": 6,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -1970,7 +1967,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3375-ff2e02aa.jpg"
  },
@@ -2005,7 +2002,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -2086,7 +2083,7 @@
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 4,
+  "impacto": 5,
   "fijada": false,
   "imagen_compartir": null
  },
@@ -2120,7 +2117,7 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 2,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3369-f9d51e8c.jpg"
  },
@@ -2184,8 +2181,8 @@
   "seccion": "seguridad",
   "ambito": "INTERNACIONAL",
   "fecha": "2026-12-24T19:51:00",
-  "imagen": "img/noticias/n3366-2b1da525.jpg",
-  "foco": "50% 38%",
+  "imagen": null,
+  "foco": null,
   "pie": "La Felcc investiga cómo llegó material explosivo a instalaciones de Emapa",
   "credito": "",
   "medios": [],
@@ -2193,9 +2190,9 @@
   "enlaces": [],
   "boletin": null,
   "edicion": null,
-  "impacto": 1,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3366-44639ff6.jpg"
+  "imagen_compartir": null
  },
  {
   "id": 3346,
@@ -2277,14 +2274,13 @@
  {
   "id": 3364,
   "slug": "estudio-calcula-34-800-muertos-por-terremotos-en-venezuela",
-  "titular": "Estudio calcula 34.800 muertos por terremotos en Venezuela",
+  "titular": "Estudio calcula 34.800 muertos por sismos en Venezuela",
   "bajada": "La cifra de la consultora Anova supera ampliamente el balance oficial de 6.509 fallecidos tras los sismos del 24 de junio.",
   "antetitulo": "ESTUDIO PRIVADO CONTRA BALANCE OFICIAL",
   "lugar": "",
   "cuerpo": [
-   "Un estudio de la consultora Anova estima que los terremotos del 24 de junio dejaron 34.800 fallecidos en Venezuela, una cifra que supera ampliamente el balance oficial de 6.509 muertes.",
-   "La estimación se basa en simulaciones y evaluaciones de edificios afectados por los sismos, según el análisis de la consultora.",
-   "Hasta el momento, las autoridades venezolanas no se han pronunciado sobre esta estimación, que contrasta con el recuento oficial difundido tras los terremotos."
+   "Un estudio de la consultora Anova estima que los terremotos del 24 de junio dejaron 34.800 fallecidos en Venezuela, cifra que supera ampliamente el balance oficial de 6.509 muertes.",
+   "La estimación se basa en simulaciones y evaluaciones de edificios afectados por los sismos."
   ],
   "datos": [
    "34.800 fallecidos estimados por la consultora Anova",
@@ -2297,16 +2293,16 @@
   "fecha": "2026-12-24T19:34:00",
   "imagen": "img/noticias/n3364-e02089ef.jpg",
   "foco": "50% 38%",
-  "pie": "Estudio calcula 34.800 muertos por terremotos en Venezuela",
+  "pie": "Estudio calcula 34.800 muertos por sismos en Venezuela",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 1,
+  "boletin": 19,
+  "edicion": 19,
+  "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3364-619a5d4e.jpg"
+  "imagen_compartir": "img/compartir/n3364-9ec01daa.jpg"
  },
  {
   "id": 3363,
@@ -2371,42 +2367,44 @@
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
-  "boletin": null,
-  "edicion": null,
-  "impacto": 2,
+  "boletin": 19,
+  "edicion": 19,
+  "impacto": 3,
   "fijada": false,
   "imagen_compartir": "img/compartir/n3220-7b927262.jpg"
  },
  {
   "id": 3330,
   "slug": "hallan-muerto-a-joven-de-18-anos-en-el-lago-titicaca",
-  "titular": "Hallan muerto a joven de 18 años en el lago Titicaca",
-  "bajada": "El cuerpo de Jhojan Jhosep Choque Arapa, reportado como desaparecido, flotaba frente al puerto muelle de Puno. Los lancheros piden más vigilancia en la zona.",
-  "antetitulo": "HALLAZGO EN EL PUERTO MUELLE DE LA CIUDAD DE PUNO",
+  "titular": "Hallan muerto a joven de 18 años en el lago y Serenazgo auxilia a mujer ebria",
+  "bajada": "El cuerpo de Jhojan Jhosep Choque Arapa flotaba frente al puerto muelle de Puno. En otro hecho, serenos llevaron a su casa a una mujer hallada en la vía pública.",
+  "antetitulo": "DOS INTERVENCIONES EN LA CIUDAD DE PUNO",
   "lugar": "Puno",
   "cuerpo": [
-   "El cuerpo sin vida de un joven fue hallado la mañana del jueves 24 de diciembre flotando en las aguas del lago Titicaca, frente al puerto muelle de la ciudad de Puno. La víctima fue identificada como Jhojan Jhosep Choque Arapa, de 18 años, quien había sido reportado como desaparecido.",
-   "## EL HALLAZGO",
-   "Lancheros que divisaron el cuerpo desde sus embarcaciones alertaron del hecho. La víctima vestía una prenda de color negro. Personal de la Marina de Guerra acudió al lugar, confirmó la presencia del cadáver y comunicó lo ocurrido a las autoridades correspondientes.",
-   "Hasta el lugar se esperaba la llegada del fiscal de turno y de efectivos de la Policía Nacional. Ellos debían realizar las diligencias de levantamiento del cuerpo e iniciar las investigaciones que permitan establecer las circunstancias de su muerte, que por ahora no han sido aclaradas.",
-   "## PIDEN VIGILANCIA",
-   "Tras el hallazgo, los lancheros de Puno exigieron mayor presencia policial y de Serenazgo en la zona del puerto muelle. Según su planteamiento, en el sector se realizan actividades náuticas y turísticas, y la falta de control facilita situaciones de riesgo, como el consumo de alcohol en embarcaciones.",
-   "Los trabajadores consideran urgente que las autoridades incrementen los operativos y refuercen la vigilancia en el lago."
+   "Dos hechos distintos se registraron en la ciudad de Puno: el hallazgo del cuerpo de un joven en el lago Titicaca y el auxilio de Serenazgo a una mujer que estaba en la vía pública en aparente estado de ebriedad.",
+   "## HALLAZGO EN EL LAGO",
+   "El cuerpo sin vida de un joven fue hallado la mañana del jueves 24 de diciembre flotando en las aguas del lago Titicaca, frente al puerto muelle de la ciudad de Puno. La víctima fue identificada como Jhojan Jhosep Choque Arapa, de 18 años, quien había sido reportado como desaparecido. En un primer reporte, aún sin identificar, se habló de un varón que vestía una casaca negra; otro reporte describió una polera negra.",
+   "Los lancheros que divisaron el cuerpo alertaron del hecho. Personal de la Marina de Guerra acudió al lugar, confirmó la presencia del cadáver y lo comunicó a las autoridades correspondientes.",
+   "Se esperaba la llegada del fiscal de turno y de efectivos de la Policía Nacional para el levantamiento del cuerpo y el inicio de las investigaciones. Las circunstancias de la muerte aún no han sido aclaradas.",
+   "Tras el hallazgo, los lancheros de Puno exigieron mayor presencia policial y de Serenazgo en la zona del puerto muelle. Según planteó el gremio, en el sector se realizan actividades náuticas y turísticas, y la falta de control facilita situaciones de riesgo, como el consumo de alcohol en embarcaciones. Consideran urgente que se incrementen los operativos y se refuerce la vigilancia en el lago.",
+   "## MUJER AUXILIADA",
+   "Por otro lado, agentes de Serenazgo de la Municipalidad Provincial de Puno auxiliaron a una mujer que estaba recostada en plena vía pública, aparentemente en estado de ebriedad. La intervención ocurrió en la madrugada del martes 22 de diciembre, a las 12:26 a. m. aproximadamente, tras una alerta de la Central de Monitoreo, en la intersección de los jirones 29 de Junio y José Mariátegui.",
+   "Al llegar, los serenos encontraron a la mujer expuesta a diversos peligros y la auxiliaron hasta que reaccionó y pudo dar la dirección de su vivienda. Luego la trasladaron a su domicilio."
   ],
   "datos": [
-   "Cuerpo hallado flotando frente al puerto muelle de Puno la mañana del 24 de diciembre",
-   "Víctima identificada como Jhojan Jhosep Choque Arapa (18), reportado como desaparecido",
-   "Lancheros alertaron del hallazgo; la Marina de Guerra confirmó el cadáver y avisó a las autoridades",
-   "Se esperaba al fiscal de turno y a la Policía Nacional para el levantamiento del cuerpo",
-   "Lancheros exigen más presencia policial y de Serenazgo"
+   "Cuerpo de Jhojan Jhosep Choque Arapa (18) hallado flotando frente al puerto muelle de Puno el 24 de diciembre",
+   "La Marina de Guerra confirmó el cadáver; se esperaba al fiscal de turno y a la Policía Nacional",
+   "Lancheros exigen más presencia policial y de Serenazgo en la zona",
+   "Serenazgo auxilió a una mujer en aparente estado de ebriedad a las 12:26 a. m. del martes 22 de diciembre",
+   "Intervención en la intersección de los jirones 29 de Junio y José Mariátegui tras alerta de la Central de Monitoreo"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
   "ambito": "LOCAL",
   "fecha": "2026-12-24T19:20:00",
-  "imagen": "img/noticias/n3330-2f213a8b.jpg",
+  "imagen": "img/noticias/n3330-989135b3.jpg",
   "foco": "50% 38%",
-  "pie": "Hallan muerto a joven de 18 años en el lago Titicaca",
+  "pie": "Hallan muerto a joven de 18 años en el lago y Serenazgo auxilia a mujer ebria",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -2415,7 +2413,7 @@
   "edicion": 19,
   "impacto": 9,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3330-bc3b2ea4.jpg"
+  "imagen_compartir": "img/compartir/n3330-8ee74f49.jpg"
  },
  {
   "id": 3362,
@@ -2601,23 +2599,21 @@
  {
   "id": 3355,
   "slug": "pavo-a-s-17-el-kilo-ofrecen-en-feria-de-yura-por-nochebuena",
-  "titular": "Pavo a S/ 17 el kilo ofrecen en feria de Yura por Nochebuena",
-  "bajada": "Comerciantes del kilómetro 16 de la vía Arequipa-Yura también venden porciones a S/ 18 y pollo a S/ 10.50.",
-  "antetitulo": "FERIA NAVIDAD Y EMPRENDEDORES EN YURA",
+  "titular": "Pavo a S/ 17 el kilo se vende en feria de Yura",
+  "bajada": "Los comerciantes también ofrecen el ave por partes a S/ 18 el kilo y pollo a S/ 10.50.",
+  "antetitulo": "FERIA NAVIDAD Y EMPRENDEDORES EN EL KILÓMETRO 16",
   "lugar": "Yura",
   "cuerpo": [
-   "A pocas horas de la celebración de Nochebuena, la Feria Navidad y Emprendedores, instalada en el distrito de Yura, ofrece pavo entero a S/ 17 el kilogramo. Los comerciantes también permiten comprarlo por partes a S/ 18 el kilo, una alternativa para las familias que necesitan cantidades menores.",
-   "La feria funciona a la altura del kilómetro 16 de la vía Arequipa-Yura, en una zona próxima a la vía auxiliar de tierra. En este espacio, los vendedores ofrecen carnes, verduras, tubérculos y otros productos de consumo familiar. Según indicaron, los clientes pueden adquirir porciones según sus necesidades y presupuesto.",
-   "Durante un recorrido por los puestos, una comerciante informó que el kilogramo de pollo se vende a S/ 10.50. Precisó que esperaba la llegada de nueva mercadería y no confirmó el precio del pavipollo. En el área de productos agrícolas, el choclo se comercializa a S/ 5 y las habas a S/ 4.50. La papa Salamanca se ofrece a S/ 5 el kilogramo, mientras que otras variedades alcanzan los S/ 5.50 y S/ 6. Los comerciantes señalaron que mantienen valores similares a los registrados anteriormente.",
-   "Los precios en Yura muestran diferencias frente a otros centros de abastos de Arequipa. El 23 de diciembre, el mercado Nueva Esperanza, en la plataforma comercial Andrés Avelino Cáceres, registró el kilo de pavo entre S/ 17 y S/ 17.50. En ese establecimiento, los comerciantes advirtieron sobre posibles incrementos por la demanda navideña. Un recorrido por la Feria del Altiplano y el mercado Nueva Esperanza reportó precios de pollo entre S/ 10.50 y S/ 11.50 por kilogramo, y el choclo desde S/ 3.50, según el establecimiento.",
-   "Estas cifras corresponden a consultas realizadas en mercados distintos y no representan un precio general para toda la ciudad. En Yura, los montos consignados corresponden a los puestos visitados durante el recorrido. La feria del kilómetro 16 reúne opciones para quienes buscan realizar sus compras sin trasladarse hasta otras plataformas comerciales. Los precios pueden variar según el puesto, la disponibilidad y la cantidad adquirida."
+   "A pocas horas de Nochebuena, la Feria Navidad y Emprendedores, instalada en el distrito de Yura, ofrece pavo entero a S/ 17 el kilogramo. Los comerciantes también lo venden por partes a S/ 18 el kilo, una opción para las familias que necesitan cantidades menores.",
+   "La feria funciona a la altura del kilómetro 16 de la vía Arequipa-Yura, cerca de la vía auxiliar de tierra. Allí se venden carnes, verduras y tubérculos.",
+   "Una comerciante informó que el kilo de pollo cuesta S/ 10.50 y que esperaba nueva mercadería, por lo que no confirmó el precio del pavipollo. El choclo se vende a S/ 5, las habas a S/ 4.50 y la papa Salamanca a S/ 5 el kilo. Otras variedades de papa llegan a S/ 5.50 y S/ 6.",
+   "El 23 de diciembre, el mercado Nueva Esperanza, en la plataforma comercial Andrés Avelino Cáceres, registró el pavo entre S/ 17 y S/ 17.50 el kilo."
   ],
   "datos": [
-   "Pavo entero a S/ 17 el kilogramo en la Feria Navidad y Emprendedores de Yura",
+   "Pavo entero a S/ 17 el kilogramo en la feria de Yura",
    "Pavo por partes a S/ 18 el kilogramo",
    "Pollo a S/ 10.50 el kilogramo",
    "Choclo a S/ 5 y habas a S/ 4.50",
-   "Papa Salamanca a S/ 5 el kilogramo; otras variedades entre S/ 5.50 y S/ 6",
    "Feria ubicada en el kilómetro 16 de la vía Arequipa-Yura"
   ],
   "tema": "Economía",
@@ -2626,7 +2622,7 @@
   "fecha": "2026-12-24T18:00:00",
   "imagen": "img/noticias/n3355-3ccdeb91.jpg",
   "foco": "50% 38%",
-  "pie": "Pavo a S/ 17 el kilo ofrecen en feria de Yura por Nochebuena",
+  "pie": "Pavo a S/ 17 el kilo se vende en feria de Yura",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -2635,7 +2631,7 @@
   "edicion": 19,
   "impacto": 3,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3355-fd7ec853.jpg"
+  "imagen_compartir": "img/compartir/n3355-2087ee1a.jpg"
  },
  {
   "id": 3354,
@@ -2676,22 +2672,25 @@
  {
   "id": 3351,
   "slug": "cuatro-delincuentes-roban-mas-de-s-20-mil-de-canastas-navidenas-en-san-miguel",
-  "titular": "Cuatro delincuentes roban más de S/ 20 mil de canastas navideñas en San Miguel",
-  "bajada": "Los sujetos, a bordo de dos motos lineales, ingresaron a una vivienda de la urbanización San Carlos y dispararon en tres ocasiones.",
-  "antetitulo": "ASALTO A JUNTA NAVIDEÑA EN SAN MIGUEL",
+  "titular": "Cuatro encapuchados roban S/ 20 mil de junta navideña",
+  "bajada": "Los sujetos llegaron en dos motos lineales a una vivienda de la urbanización San Carlos, dispararon tres veces y agredieron a los presentes.",
+  "antetitulo": "ASALTO A VIVIENDA DONDE SE GUARDABA DINERO DE UNA JUNTA",
   "lugar": "San Miguel",
   "cuerpo": [
-   "Cuatro delincuentes armados asaltaron una vivienda en la urbanización San Carlos, distrito de San Miguel, y se llevaron más de S/ 20 mil que pertenecían a una junta encargada de las canastas navideñas de unas 30 personas.",
-   "Los sujetos, provistos de pasamontañas, llegaron al inmueble a bordo de dos motos lineales. Tres de ellos ingresaron a la casa, mientras que el cuarto se quedó afuera como campana.",
-   "En el interior se encontraban alrededor de 11 personas, entre ellas niños. Los asaltantes realizaron tres disparos y agredieron a los presentes antes de apoderarse del dinero.",
-   "Tras el robo, los delincuentes fugaron con dirección al puente Independencia. La policía investiga el hecho para dar con el paradero de los responsables."
+   "Cuatro delincuentes armados asaltaron una vivienda en la urbanización San Carlos, distrito de San Miguel, y se llevaron más de S/ 20 mil. El dinero pertenecía a una junta para las canastas de Navidad, conformada por aproximadamente 30 personas.",
+   "Los sujetos, provistos de pasamontañas, llegaron al inmueble a bordo de dos motos lineales. Tres de ellos ingresaron a la casa, mientras que el cuarto se quedó afuera haciendo de campana.",
+   "## LOS DISPAROS",
+   "En el interior se encontraban alrededor de 11 personas, entre ellas niños. Los delincuentes realizaron tres disparos y agredieron a los presentes antes de apoderarse del dinero, que se guardaba en la vivienda para la compra de las canastas.",
+   "Finalmente, los asaltantes huyeron con dirección al puente Independencia.",
+   "## LA INVESTIGACIÓN",
+   "La policía investiga el hecho para dar con el paradero de los responsables. El caso se suma a los reportes de inseguridad que preocupan a los vecinos de la zona."
   ],
   "datos": [
    "Más de S/ 20 mil robados",
    "Cuatro delincuentes en dos motos lineales",
    "Urbanización San Carlos, distrito de San Miguel",
-   "Tres disparos y agresión a 11 personas, entre ellas niños",
-   "Junta de canastas navideñas conformada por unas 30 personas"
+   "Tres disparos y agresión a unas 11 personas, entre ellas niños",
+   "Junta de canastas navideñas de unas 30 personas"
   ],
   "tema": "Seguridad/Policiales",
   "seccion": "seguridad",
@@ -2699,16 +2698,16 @@
   "fecha": "2026-12-24T15:56:00",
   "imagen": "img/noticias/n3351-b92a8d53.jpg",
   "foco": "50% 38%",
-  "pie": "Cuatro delincuentes roban más de S/ 20 mil de canastas navideñas en San Miguel",
+  "pie": "Cuatro encapuchados roban S/ 20 mil de junta navideña",
   "credito": "",
   "medios": [],
   "fuentes": 1,
   "enlaces": [],
   "boletin": 19,
   "edicion": 19,
-  "impacto": 7,
+  "impacto": 8,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3351-dceecf40.jpg"
+  "imagen_compartir": "img/compartir/n3351-eed7ecaa.jpg"
  },
  {
   "id": 3349,
@@ -2747,18 +2746,14 @@
  {
   "id": 3348,
   "slug": "alumna-denuncia-a-docente-por-maltrato-psicologico-en-nunoa",
-  "titular": "Alumna denuncia a docente por maltrato psicológico en Nuñoa",
+  "titular": "Alumna denuncia maltrato psicológico de docente en Nuñoa",
   "bajada": "La estudiante del instituto tecnológico acusa a Faustino López de restarle puntos de manera injusta en sus evaluaciones y pide que intervengan las autoridades.",
-  "antetitulo": "DENUNCIA PÚBLICA CONTRA DOCENTE EN LA PROVINCIA DE MELGAR",
+  "antetitulo": "DENUNCIA DE PARTE CONTRA UN DOCENTE EN MELGAR",
   "lugar": "Nuñoa",
   "cuerpo": [
    "Una estudiante del Instituto de Educación Superior Tecnológico Público de Nuñoa, en la provincia de Melgar, denunció públicamente a un docente por presunto maltrato psicológico. La alumna identificó al profesor como Faustino López y lo acusa de restarle puntos de manera injusta en sus evaluaciones.",
-   "La estudiante expresó su indignación por lo ocurrido y pidió que las autoridades competentes intervengan para esclarecer los hechos. Se trata de una denuncia de parte: hasta el momento no se conoce la versión del docente señalado.",
-   "## EL RECLAMO",
-   "La denuncia apunta a dos aspectos. El primero es el trato que, según la alumna, recibe de parte del docente, que describe como maltrato psicológico. El segundo es la calificación: sostiene que se le restan puntos sin justificación en las evaluaciones.",
-   "El caso ha generado cuestionamientos sobre el trato que reciben los estudiantes del instituto y sobre la transparencia con la que se califican sus evaluaciones.",
-   "## QUÉ SE ESPERA",
-   "La institución deberá escuchar la denuncia y garantizar una investigación imparcial que permita determinar responsabilidades. La alumna pide que las autoridades competentes intervengan para aclarar si hubo maltrato y si las calificaciones se aplicaron con criterios justos."
+   "La estudiante expresó su indignación y pidió que las autoridades competentes intervengan para esclarecer lo ocurrido. Se trata de una denuncia de parte: hasta el momento no se conoce la versión del docente señalado.",
+   "El caso ha generado cuestionamientos sobre el trato que reciben los estudiantes y sobre la transparencia en las evaluaciones. La institución deberá escuchar la denuncia y garantizar una investigación imparcial para determinar responsabilidades."
   ],
   "datos": [
    "Una alumna del Instituto de Educación Superior Tecnológico Público de Nuñoa denunció a un docente",
@@ -2773,7 +2768,7 @@
   "fecha": "2026-12-24T15:30:00",
   "imagen": "img/noticias/n3348-0b61f8a3.jpg",
   "foco": "39% 38%",
-  "pie": "Alumna denuncia a docente por maltrato psicológico en Nuñoa",
+  "pie": "Alumna denuncia maltrato psicológico de docente en Nuñoa",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -2782,6 +2777,6 @@
   "edicion": 19,
   "impacto": 5,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3348-480815c8.jpg"
+  "imagen_compartir": "img/compartir/n3348-d32f5c5b.jpg"
  }
 ]
