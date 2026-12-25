@@ -463,12 +463,15 @@
  {
   "id": 3288,
   "slug": "huaico-en-san-gaban-deja-61-muertos-y-60-desaparecidos",
-  "titular": "Huaico en San Gabán deja 61 muertos y 60 desaparecidos",
-  "bajada": "El alud arrastró dos buses y otros vehículos en Tiuni. La Fiscalía entrega cuerpos en Macusani y la búsqueda sigue con cifras sujetas a cambio.",
+  "titular": "San Gabán: suben a 70 los fallecidos y familias pasan Navidad buscando a desaparecidos",
+  "bajada": "El Ministerio Público informó que en la Nochebuena se recuperaron 17 cuerpos más. Unas 50 personas siguen sin ser halladas y el alcalde reclama más apoyo aéreo y víveres.",
   "antetitulo": "TRAGEDIA EN LA INTEROCEÁNICA, CARABAYA",
   "lugar": "San Gabán",
   "cuerpo": [
-   "Un huaico cayó cerca de las 11:00 p. m. del lunes 21 de diciembre en el sector Tiuni, del centro poblado de Chacaneque, distrito de San Gabán, provincia de Carabaya. El alcalde distrital, Antonio Escobar, confirmó que los fallecidos subieron a 61, mientras continúa la búsqueda de unos 60 desaparecidos.",
+   "El número de fallecidos por el huaico que cayó la noche del lunes 21 de diciembre en el sector Thiuni (Tiuni), distrito de San Gabán, provincia de Carabaya, subió a 70 este viernes 25 de diciembre, según informó el alcalde electo Edwin Díaz. El Ministerio Público precisó que en la Nochebuena se recuperaron 17 cuerpos más bajo el lodo y las piedras.",
+   "De los 70 fallecidos, 51 ya fueron identificados y entregados a sus familias; los otros 19 permanecen en la morgue de Macusani porque su estado aún impide reconocerlos. Las autoridades estiman que unas 50 personas siguen desaparecidas, y decenas de familias pasaron la Navidad junto al cauce del río buscando a sus parientes.",
+   "El alcalde distrital Antonio Escobar reclamó la falta de un puente aéreo permanente y de abastecimiento para sostener la búsqueda: dijo que solo llegaron dos aviones de la FAP, cuando se prometieron tres. Pobladores denuncian además escasez de arroz, verduras y medicinas en las boticas, y que la búsqueda la sostienen sobre todo ronderos y vecinos.",
+   "## LO QUE SE SABÍA",
    "El lodo y las rocas se desprendieron tras intensas lluvias en las zonas altas de la Interoceánica. El alud arrastró unos 150 metros a diez vehículos: dos buses interprovinciales de las empresas Mendívil y Reyna, de la ruta Puerto Maldonado–Juliaca, además de autos, combis y una miniván. También alcanzó una vivienda al borde de la vía.",
    "## LAS CIFRAS",
    "El Centro de Operaciones de Emergencia Regional (COER) Puno, en su Reporte Complementario N.° 1007, con datos hasta las 10:30 a. m. del miércoles 23 de diciembre, registró 54 fallecidos, 60 heridos y 60 desaparecidos. Reportó además 19 viviendas destruidas, unas 10 hectáreas de cultivos perdidas y cortes de agua, luz, telefonía e internet.",
@@ -480,10 +483,14 @@
    "La vicegobernadora Margot De la Riva Valle entregó 20 viviendas temporales, carpas, colchones y frazadas, que recibió el alcalde Escobar. “El gobierno regional nunca los va a abandonar”, expresó. Escobar exigió al Ejecutivo más personal y recursos."
   ],
   "datos": [
+   "Fallecidos suben a 70 el 25 de diciembre, según el alcalde electo Edwin Díaz",
+   "17 cuerpos recuperados en la Nochebuena, según el Ministerio Público",
+   "51 cuerpos identificados y entregados; 19 en la morgue de Macusani",
+   "Unas 50 personas siguen desaparecidas",
+   "INDECI, 24/12: 64 fallecidos, 50 heridos y 60 desaparecidos",
+   "Alcalde Escobar: llegaron 2 aviones de la FAP de 3 prometidos",
    "Huaico cerca de las 11:00 p. m. del lunes 21 de diciembre en Tiuni, San Gabán",
-   "Último balance: 61 fallecidos y unos 60 desaparecidos, según el alcalde",
    "COER Puno, reporte N.° 1007: 54 fallecidos, 60 heridos, 60 desaparecidos",
-   "Un reporte preliminar eleva los muertos a 70, con 51 cuerpos entregados",
    "Gobierno Regional entregó 20 viviendas temporales y ayuda humanitaria",
    "Ampliación del tramo afectado de dos tramos de 500 metros a 2,4 kilómetros, según el ministro de Transportes",
    "Estimación de unos 120 heridos del ministro de Transportes",
@@ -500,7 +507,7 @@
   "fecha": "2026-12-25T04:05:00",
   "imagen": "img/noticias/n3288-7e7a3828.jpg",
   "foco": "83% 36%",
-  "pie": "Huaico en San Gabán deja 61 muertos y 60 desaparecidos",
+  "pie": "San Gabán: suben a 70 los fallecidos y familias pasan Navidad buscando a desaparecidos",
   "credito": "",
   "medios": [],
   "fuentes": 1,
@@ -509,7 +516,7 @@
   "edicion": 19,
   "impacto": 10,
   "fijada": false,
-  "imagen_compartir": "img/compartir/n3288-047ee969.jpg"
+  "imagen_compartir": "img/compartir/n3288-18bd2c79.jpg"
  },
  {
   "id": 3432,
